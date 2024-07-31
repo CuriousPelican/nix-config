@@ -1,0 +1,42 @@
+{
+  lib,
+  config,
+  ...
+}:
+with lib;
+with lib.custom; let
+  cfg = config.roles.desktop;
+in {
+  options.roles.desktop = {
+    enable = mkEnableOption "Enable desktop configuration.";
+  };
+
+  config = mkIf cfg.enable {
+    # boot.binfmt.emulatedSystems = ["aarch64-linux"];
+
+    roles.common.enable = true;
+
+    hardware = {
+      audio.enable = true;
+      bluetoothctl.enable = true;
+      printing.enable = true;
+    };
+
+    services.custom = {
+      # flatpak.enable = true;
+      syncthing.enable = true;
+      syncthing.isClient = true;
+      # tailscale.enable = true;
+      # tailscale.role = "client";
+    };
+
+    system = {
+      boot.plymouth = true;
+    };
+
+    user = {
+      name = "curious";
+    };
+  };
+}
+
