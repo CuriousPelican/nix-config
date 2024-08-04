@@ -1,3 +1,4 @@
+# TODO: syncthing support for file (path) based secrets
 {
   options,
   config,
@@ -11,30 +12,27 @@ with lib.custom; let
 in {
   options.services.custom.syncthing = with types; {
     enable = mkEnableOption "Enable syncthing.";
-    devices = mkOpt (listOf str) [ "ubuntuserver" ] "Devices to syncthing (search under syncthing/devices in secrets).";
     #TODO: Move to device specific ?
-    isClient = mkEnableOption "Configures my client shares.";
+    role = mkOpt str "client" "Configures base shares (id, name, path, ...). Choose between `client` (and nothing else for now).";
   };
 
   config = mkIf cfg.enable {
     services.syncthing = { # default port: 8384
       enable = true;
       openDefaultPorts = true;
+      relay.enable = true;
+      settings.options.urAccepted = -1;
+      
       user = config.user.name;
       group = "users";
       dataDir = "/home/${config.user.name}/.config/syncthing";
-      overrideDevices = true;
-      overrideFolders = cfg.isClient;
+      
+      overrideDevices = false;
+      overrideFolders = false;
       };
-
-    # builds a set "device" = { id = "device-id"; };
-    # services.syncthing.settings.devices = lib.genAttrs cfg.devices (name: { id = config.sops.secrets."syncthing/devices/${name}".path; });
-    services.syncthing.settings.devices = {
-      "ubuntuserver" = { id = config.sops.secrets."syncthing/devices/ubuntuserver".path; };
-    };
         
     # nested mkIf seems okay
-    services.syncthing.settings.folders = mkIf cfg.isClient {
+    services.syncthing.settings.folders = mkIf (cfg.role == "client") {
       # "name" = {
       #   id = "xxxxx-xxxxx"; # Must be same for all devices
       #   path = "path";
@@ -50,20 +48,11 @@ in {
       "A-Documents" = {
         id = "1h072-t5t40";
         path = "/home/${config.user.name}/Documents";
-        inherit (cfg) devices;
       };
       "A-Photos" = {
         id = "4dn53-hovpb";
         path = "/home/${config.user.name}/Pictures/Photos";
-        inherit (cfg) devices;
       }; 
-    };
-
-    sops.secrets = {
-      "syncthing/devices/nova" = { };
-      "syncthing/devices/fedora" = { };
-      "syncthing/devices/redmi" = { };
-      "syncthing/devices/ubuntuserver" = { };
     };
   };
 }

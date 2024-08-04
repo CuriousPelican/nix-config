@@ -1,3 +1,4 @@
+# TODO: automate more with authkey & extrargs ?
 {
   options,
   config,
@@ -8,7 +9,7 @@
 with lib;
 with lib.custom; let
   cfg = config.services.custom.tailscale;
-  loginServer = "tailscale.${config.sops.secrets.baseDomain.path}";
+#   loginServer = "tailscale.${config.sops.secrets.baseDomain.path}"; # useless, only applied in tailscale up
 in {
   options.services.custom.tailscale = with types; {
     enable = mkEnableOption "Enable tailscale.";
@@ -21,11 +22,7 @@ in {
       openFirewall = true;
       port = 41641; # 41641 is the default
       useRoutingFeatures = cfg.role; # behaves on NixOS firewall
-      # TODO: add --exit-node=${exitNode} if client ?
-      extraSetFlags = [
-        "--login-server=${loginServer}"
-      ]
-      ++ lib.optionals (cfg.role == "server") [ "--advertise-exit-node" ];
+      extraSetFlags = mkIf (cfg.role == "server") [ "--advertise-exit-node" ];
     };
     environment.systemPackages = with pkgs; [ 
       tailscale # CLI, go to 100.100.100.100 for web gui

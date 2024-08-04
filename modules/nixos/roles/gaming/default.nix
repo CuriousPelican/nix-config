@@ -15,7 +15,7 @@ in {
   config = mkIf cfg.enable {
     nix.settings = {
       substituters = [
-	"https://nix-gaming.cachix.org" # some specific program bins
+	"https://nix-gaming.cachix.org"
       ];
       trusted-public-keys = [
 	"nix-gaming.cachix.org-1:nbjlureqMbRAxR1gJ/f3hxemL9svXaZF/Ees8vCUUs4="
@@ -25,7 +25,8 @@ in {
     hardware = {
       xpadneo.enable = true;
       xone.enable = true;
-      opengl.enable = true;
+      # should be set by programs
+      graphics.enable = true;
     };
 
     programs = {

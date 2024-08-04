@@ -25,9 +25,9 @@ in {
     services.custom = {
       # flatpak.enable = true;
       syncthing.enable = true;
-      syncthing.isClient = true;
-      # tailscale.enable = true;
-      # tailscale.role = "client";
+      syncthing.role = "client";
+      tailscale.enable = true;
+      tailscale.role = "client";
     };
 
     system = {
