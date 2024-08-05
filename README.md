@@ -2,9 +2,7 @@
 
 - tailscale ui
 - wallpaper --> need hm
-- flatpak
 - git
-- battery
 
 ## Adding device
 

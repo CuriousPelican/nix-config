@@ -23,7 +23,7 @@ in {
     };
 
     services.custom = {
-      # flatpak.enable = true;
+      flatpak.enable = true;
       syncthing.enable = true;
       syncthing.role = "client";
       tailscale.enable = true;

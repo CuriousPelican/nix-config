@@ -8,9 +8,13 @@
     # ./disks.nix
   ];
   
+  # TODO: remove when using home manager
   users.users.curious.packages = with pkgs; [
     firefox
   ];
+  
+  hardware.battery.enable = true;
+  hardware.batteryconservation.enable = true;
   
   roles = {
     gaming.enable = true;
