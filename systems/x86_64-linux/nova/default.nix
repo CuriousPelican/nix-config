@@ -14,7 +14,6 @@
   ];
   
   hardware.battery.enable = true;
-  hardware.batteryconservation.enable = true;
   
   roles = {
     gaming.enable = true;

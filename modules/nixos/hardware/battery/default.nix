@@ -27,9 +27,9 @@ in {
     services.system76-scheduler.settings.cfsProfiles.enable = true;
 
     # Since autocpu-freq not working
-    #environment.systemPackages = [
-    #  pkgs.custom.battery-conservation
-    #];
+    environment.systemPackages = [
+      pkgs.custom.battery-conservation
+    ];
 
 # Choose between autocpu-freq, TLP & powertop --autotune !
     # Auto-cpufreq (gui included): https://github.com/AdnanHodzic/auto-cpufreq

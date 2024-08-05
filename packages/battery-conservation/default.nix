@@ -1,3 +1,4 @@
+# Script from: https://github.com/DaEpicR/Conservative-mode-linux/blob/main/battery-conservation
 {
   pkgs,
   ...
