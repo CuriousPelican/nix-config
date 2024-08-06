@@ -1,6 +1,6 @@
 ## TODO
 
-- tailscale ui
+- tailscale tray ?
 - wallpaper --> need hm
 - git
 

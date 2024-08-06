@@ -18,14 +18,20 @@ in {
 
     hardware = {
       audio.enable = true;
+      audio.noisetorch = true;
+      
       bluetoothctl.enable = true;
+      bluetoothctl.blueman = true;
+      
       printing.enable = true;
     };
 
     services.custom = {
       flatpak.enable = true;
+      
       syncthing.enable = true;
       syncthing.role = "client";
+      
       tailscale.enable = true;
       tailscale.role = "client";
     };

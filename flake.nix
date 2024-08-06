@@ -107,10 +107,7 @@
         disko.nixosModules.disko
       ];
 
-      homes.modules = with inputs; [ # to move
-        sops-nix.homeManagerModules.sops
-        stylix.homeManagerModules.stylix
-      ];
+#      homes.modules = with inputs; [ ]; # moved !
 
 #      deploy = lib.mkDeploy {inherit (inputs) self;};
     };

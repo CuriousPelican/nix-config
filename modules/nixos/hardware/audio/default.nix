@@ -12,7 +12,7 @@ in {
   options.hardware.audio = with types; {
     enable = mkEnableOption "Enable or disable hardware audio support.";
     # great gaming headsets support https://github.com/Sapd/HeadsetControl/
-    noisetorch = mkBoolOpt true "Enable or disable noisetorch noise supression app (enable by default).";
+    noisetorch = mkEnableOption "Enable or disable noisetorch."
   };
 
   config = mkIf cfg.enable {
@@ -27,14 +27,14 @@ in {
       wireplumber.enable = true;
     };
     # Noise Supression Application for PulseAudio or Pipewire
-    programs.noisetorch.enable = cfg.noisetorch;
+    programs.noisetorch.enable = cfg.controlSoftware;
 
     environment.systemPackages = with pkgs; [
-      pavucontrol
       pulsemixer
+      # TODO: remove when using home manager
       helvum
+      pavucontrol
     ];
   };
 
 }
-

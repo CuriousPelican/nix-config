@@ -10,11 +10,12 @@ with lib.custom; let
   cfg = config.hardware.bluetoothctl;
 in {
   options.hardware.bluetoothctl = {
-    enable = mkEnableOption "Enable bluetooth service and packages.";
+    enable = mkEnableOption "Enable bluetooth service.";
+    blueman = mkEnableOption "Enable bluetooth managment service blueman.";
   };
 
   config = mkIf cfg.enable {
-    services.blueman.enable = true;
+    services.blueman.enable = cfg.blueman;
     # see also mpris-proxy in home manager for media player controls
     hardware = {
       bluetooth = {
