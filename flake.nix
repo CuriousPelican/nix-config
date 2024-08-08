@@ -71,7 +71,10 @@
     
     ################################ Misc ################################
     nix-gaming.url = "github:fufexan/nix-gaming";
-    
+    nix-index-database = {
+      url = "github:nix-community/nix-index-database";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
   };
 
@@ -107,7 +110,9 @@
         disko.nixosModules.disko
       ];
 
-#      homes.modules = with inputs; [ ]; # moved !
+      homes.modules = with inputs; [
+        nix-index-database.hmModules.nix-index
+      ];
 
 #      deploy = lib.mkDeploy {inherit (inputs) self;};
     };
