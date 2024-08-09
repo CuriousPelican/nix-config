@@ -110,9 +110,7 @@
         disko.nixosModules.disko
       ];
 
-      homes.modules = with inputs; [
-        nix-index-database.hmModules.nix-index
-      ];
+#      homes.modules = with inputs; [ ];
 
 #      deploy = lib.mkDeploy {inherit (inputs) self;};
     };

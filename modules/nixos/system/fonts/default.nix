@@ -28,11 +28,13 @@ in {
 	  (nerdfonts.override {
 	    fonts = [
 	      "JetBrainsMono"
-	      "FiraCode"
-	      "Monaspace"
+	      #"FiraCode"
+	      #"Monaspace"
 	      "NerdFontsSymbolsOnly"
 	    ];
 	  })
+	  # Microsoft corefonts (libreoffice, ...)
+	  corefonts
         ]
         ++ cfg.fontslist;
 
@@ -41,8 +43,8 @@ in {
           let
             common = [
               "JetBrainsMono Nerd Font"
-              "FiraCode Nerd Font"
-              "Monaspice Nerd Font"
+              #"FiraCode Nerd Font"
+              #"Monaspice Nerd Font"
               "Symbols Nerd Font"
               "Noto Color Emoji"
             ];
