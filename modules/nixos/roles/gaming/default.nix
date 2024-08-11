@@ -45,6 +45,8 @@ in {
       winetricks
       wineWowPackages.waylandFull
       protonplus
+      
+      # move to home ?
       mangohud
 
       prismlauncher

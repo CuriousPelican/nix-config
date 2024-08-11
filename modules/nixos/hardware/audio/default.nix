@@ -28,13 +28,5 @@ in {
     };
     # Noise Supression Application for PulseAudio or Pipewire
     programs.noisetorch.enable = cfg.controlSoftware;
-
-    environment.systemPackages = with pkgs; [
-      pulsemixer
-      # TODO: remove when using home manager
-      helvum
-      pavucontrol
-    ];
   };
-
 }

@@ -1,9 +1,6 @@
 ## TODO
 
 - tailscale tray ?
-- wallpaper --> need hm
-- move audio packages
-- git
 - Choose browser
 
 ### NixOS-side Software

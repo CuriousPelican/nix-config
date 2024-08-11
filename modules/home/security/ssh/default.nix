@@ -5,9 +5,9 @@
 }:
 with lib;
 with lib.custom; let
-  cfg = config.programs.cli.tools.ssh;
+  cfg = config.security.ssh;
 in {
-  options.programs.cli.tools.ssh = with types; {
+  options.security.ssh = with types; {
     enable = mkEnableOption "Whether or not to enable ssh";
 
     extraHosts = mkOption {
