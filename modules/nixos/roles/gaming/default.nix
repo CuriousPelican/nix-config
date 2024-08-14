@@ -38,22 +38,8 @@ in {
         dedicatedServer.openFirewall = true;
         remotePlay.openFirewall = true;
         localNetworkGameTransfers.openFirewall = true;
-        };
       };
-
-    environment.systemPackages = with pkgs; [
-      winetricks
-      wineWowPackages.waylandFull
-      protonplus
-      
-      # move to home ?
-      mangohud
-
-      prismlauncher
-      lutris
-      heroic
-      bottles
-    ];
+    };
   };
 }
 
