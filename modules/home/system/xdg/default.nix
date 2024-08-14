@@ -7,17 +7,16 @@ with lib;
 with lib.custom; let
   cfg = config.system.xdg;
 
+  # Where are stored .desktop & mimeapps lists https://wiki.archlinux.org/title/XDG_MIME_Applications#mimeapps.list
   browser = [ "firefox.desktop" ];
-#  editor = [ "nvim.desktop" ];
+  editor = [ "vscodium.desktop" ];
   excel = [ "libreoffice-calc.desktop" ];
-#  fileManager = [ "thunar.desktop" ];
-#  image = [ "feh.desktop" ];
+  fileManager = [ "nautilus.desktop" ];
+  image = [ "loupe.desktop" ];
   mail = [ "thunderbird.desktop" ];
   powerpoint = [ "libreoffice-impress.desktop" ];
   terminal = [
     "kitty.desktop"
-#    "foot.desktop"
-#    "wezterm.desktop"
 #    "alacritty.desktop"
   ];
   video = [ "vlc.desktop" ];
@@ -26,7 +25,7 @@ with lib.custom; let
   # XDG MIME types
   associations = {
     "application/json" = editor;
-#    "application/pdf" = [ "org.pwmt.zathura.desktop" ];
+    "application/pdf" = browser
     "application/rss+xml" = editor;
     "application/vnd.ms-excel" = excel;
     "application/vnd.ms-powerpoint" = powerpoint;
@@ -66,12 +65,6 @@ with lib.custom; let
     "application/vnd.sun.xml.writer.global" = word;
     "application/vnd.sun.xml.writer.template" = word;
     "application/vnd.wordperfect" = word;
-#    "application/x-arj" = [ "org.kde.ark.desktop" ];
-#    "application/x-bittorrent" = [ "org.qbittorrent.qBittorrent.desktop" ];
-#    "application/x-bzip" = [ "org.kde.ark.desktop" ];
-#    "application/x-bzip-compressed-tar" = [ "org.kde.ark.desktop" ];
-#    "application/x-compress" = [ "org.kde.ark.desktop" ];
-#    "application/x-compressed-tar" = [ "org.kde.ark.desktop" ];
     "application/x-extension-htm" = browser;
     "application/x-extension-html" = browser;
     "application/x-extension-ics" = mail;
@@ -81,48 +74,16 @@ with lib.custom; let
     "application/x-extension-xht" = browser;
     "application/x-extension-xhtml" = browser;
     "application/x-flac" = video;
-#    "application/x-gzip" = [ "org.kde.ark.desktop" ];
-#    "application/x-lha" = [ "org.kde.ark.desktop" ];
-#    "application/x-lhz" = [ "org.kde.ark.desktop" ];
-#    "application/x-lzop" = [ "org.kde.ark.desktop" ];
     "application/x-matroska" = video;
     "application/x-netshow-channel" = video;
     "application/x-quicktime-media-link" = video;
     "application/x-quicktimeplayer" = video;
-#    "application/x-rar" = [ "org.kde.ark.desktop" ];
     "application/x-shellscript" = editor;
     "application/x-smil" = video;
-#    "application/x-tar" = [ "org.kde.ark.desktop" ];
-#    "application/x-tarz" = [ "org.kde.ark.desktop" ];
-#    "application/x-wine-extension-ini" = [ "org.kde.kate.desktop" ];
-#    "application/x-zoo" = [ "org.kde.ark.desktop" ];
     "application/xhtml+xml" = browser;
     "application/xml" = editor;
-#    "application/zip" = [ "org.kde.ark.desktop" ];
     "audio/*" = video;
     "image/*" = image;
-#    "image/bmp" = [ "org.kde.gwenview.desktop" ];
-#    "image/gif" = [ "org.kde.gwenview.desktop" ];
-#    "image/jpeg" = [ "org.kde.gwenview.desktop" ];
-#    "image/jpg" = [ "org.kde.gwenview.desktop" ];
-#    "image/pjpeg" = [ "org.kde.gwenview.desktop" ];
-#    "image/png" = [ "org.kde.gwenview.desktop" ];
-#    "image/svg+xml" = [ "org.inkscape.Inkscape.desktop" ];
-#    "image/tiff" = [ "org.kde.gwenview.desktop" ];
-#    "image/x-compressed-xcf" = [ "gimp.desktop" ];
-#    "image/x-fits" = [ "gimp.desktop" ];
-#    "image/x-icb" = [ "org.kde.gwenview.desktop" ];
-#    "image/x-ico" = [ "org.kde.gwenview.desktop" ];
-#    "image/x-pcx" = [ "org.kde.gwenview.desktop" ];
-#    "image/x-portable-anymap" = [ "org.kde.gwenview.desktop" ];
-#    "image/x-portable-bitmap" = [ "org.kde.gwenview.desktop" ];
-#    "image/x-portable-graymap" = [ "org.kde.gwenview.desktop" ];
-#    "image/x-portable-pixmap" = [ "org.kde.gwenview.desktop" ];
-#    "image/x-psd" = [ "gimp.desktop" ];
-#    "image/x-xbitmap" = [ "org.kde.gwenview.desktop" ];
-#    "image/x-xcf" = [ "gimp.desktop" ];
-#    "image/x-xpixmap" = [ "org.kde.gwenview.desktop" ];
-#    "image/x-xwindowdump" = [ "org.kde.gwenview.desktop" ];
     "inode/directory" = fileManager;
     "message/rfc822" = mail;
     "text/*" = editor;
@@ -133,23 +94,16 @@ with lib.custom; let
     "x-scheme-handler/about" = browser;
     "x-scheme-handler/chrome" = browser;
     "x-scheme-handler/discord" = [ "discord.desktop" ];
-#    "x-scheme-handler/etcher" = [ "balena-etcher-electron.desktop" ];
     "x-scheme-handler/ftp" = browser;
-#    "x-scheme-handler/gitkraken" = [ "GitKraken.desktop" ];
     "x-scheme-handler/http" = browser;
     "x-scheme-handler/https" = browser;
     "x-scheme-handler/mailto" = mail;
     "x-scheme-handler/mid" = mail;
-#    "x-scheme-handler/spotify" = [ "spotify.desktop" ];
     "x-scheme-handler/terminal" = terminal;
-#    "x-scheme-handler/tg" = [ "org.telegram.desktop" ];
     "x-scheme-handler/unknown" = browser;
     "x-scheme-handler/webcal" = mail;
     "x-scheme-handler/webcals" = mail;
-#    "x-scheme-handler/x-github-client" = [ "github-desktop.desktop" ];
-#    "x-scheme-handler/x-github-desktop-auth" = [ "github-desktop.desktop" ];
     "x-www-browser" = browser;
-    # "x-scheme-handler/chrome" = ["chromium-browser.desktop"];
   };
 in {
   options.system.xdg = {

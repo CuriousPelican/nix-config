@@ -22,6 +22,7 @@ in {
       ublock-origin
       sponsorblock
       return-youtube-dislikes
+      addy_io
     ]) "Extensions to install";
 
     policies = mkOpt attrs {

@@ -6,9 +6,9 @@
 }:
 with lib;
 with lib.custom; let
-  cfg = config.programs.gui.communication.discord;
+  cfg = config.programs.gui.discord;
 in {
-  options.programs.gui.communication.discord = {
+  options.programs.gui.discord = {
     enable = mkEnableOption "Whether or not to enable discord with vencord.";
   };
 

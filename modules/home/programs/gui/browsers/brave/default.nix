@@ -23,6 +23,7 @@ in {
         { id = "mnjggcdmjocbbbhaepdhchncahnbgone"; } # sponsorblock
         { id = "gebbhagfogifgggkldgodflihgfeippi"; } # return-youtube-dislikes
         { id = "acmacodkjbdgmoleebolmdjonilkdbch"; } # rabby wallet
+        { id = "iadbdpnoknmbdeolbapdackdcogdmjpe"; } # addy_io
       ];
     };
   };

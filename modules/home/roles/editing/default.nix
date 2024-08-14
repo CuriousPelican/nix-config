@@ -1,0 +1,20 @@
+{
+  lib,
+  config,
+  pkgs,
+  ...
+}:
+with lib;
+with lib.custom; let
+  cfg = config.roles.editing;
+in {
+  options.roles.editing = {
+    enable = mkEnableOption "Enable editing (photo, video, ...) configuration";
+  };
+
+  config = mkIf cfg.enable {
+    home.packages = with pkgs; [
+      gimp
+    ];
+  };
+}

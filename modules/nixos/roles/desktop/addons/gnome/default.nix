@@ -32,6 +32,11 @@ in {
     environment.gnome.excludePackages = with pkgs.gnome; [
       pkgs.gnome-tour # tuto
       pkgs.geary # email reader
+      # already as home packages
+      pkgs.baobab
+      pkgs.gnome-text-editor
+      pkgs.loupe
+      pkgs.gnome-disk-utility
     ];
 
     services.udev.packages = with pkgs; [gnome.gnome-settings-daemon];

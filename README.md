@@ -1,7 +1,11 @@
 ## TODO
 
-- tailscale tray ?
-- Choose browser
+- roles
+- mangohud config
+- xdg default apps (verify there https://wiki.archlinux.org/title/XDG_MIME_Applications#mimeapps.list)
+- devenv / direnv
+- hyprland ?
+- topology & snowflake docs
 
 ### NixOS-side Software
 - Gaming-related
@@ -22,3 +26,5 @@
 
 - pass manager: syncthing ID, user ssh & age keys
 - add to .sops.yaml host key
+
+## Inspired By
