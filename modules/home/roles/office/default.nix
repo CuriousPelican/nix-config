@@ -20,6 +20,7 @@ in {
     home.packages = with pkgs; [
       gnome-text-editor
       onlyoffice
+      switcheroo # ImageMagick dependency fixed
     ];
   };
 }

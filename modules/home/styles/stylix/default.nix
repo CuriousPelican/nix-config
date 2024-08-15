@@ -32,6 +32,8 @@ in {
 
       image = lib.snowfall.fs.get-file "packages/wallpapers/wallpapers/${cfg.wallpaper}"; # wallpaper, aparently needed
 
+      polarity = "either";
+
       cursor = {
         name = "Bibata-Modern-Classic";
         package = pkgs.bibata-cursors;

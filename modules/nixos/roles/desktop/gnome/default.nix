@@ -7,9 +7,9 @@
 }:
 with lib;
 with lib.custom; let
-  cfg = config.roles.desktop.addons.gnome;
+  cfg = config.roles.desktop.gnome;
 in {
-  options.roles.desktop.addons.gnome = with types; {
+  options.roles.desktop.gnome = with types; {
     enable = mkEnableOption "Enable or disable the gnome DE.";
   };
 
@@ -40,11 +40,6 @@ in {
     ];
 
     services.udev.packages = with pkgs; [gnome.gnome-settings-daemon];
-
-    environment.systemPackages = with pkgs; [
-      gnome-tweaks
-      dconf-editor
-    ];
   };
 }
 

@@ -8,20 +8,14 @@
     # ./disks.nix
   ];
   
-  # TODO: remove when using home manager
-  users.users.curious.packages = with pkgs; [
-    firefox
-  ];
-  
   hardware.battery.enable = true;
   
   roles = {
     gaming.enable = true;
+    
     desktop = {
       enable = true;
-      addons = {
-        gnome.enable = true;
-      };
+      gnome.enable = true;
     };
   };
 

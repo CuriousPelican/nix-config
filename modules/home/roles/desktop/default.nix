@@ -15,7 +15,14 @@ in {
   config = mkIf cfg.enable {
     roles = {
       common.enable = true;
+
+      audio.enable = true;
       development.enable = true;
+      hardware.enable = true;
+      monitoring.enable = true;
+      networking.enable = true;
+      office.enable = true;
+      video.enable = true;
     };
     
     programs = {

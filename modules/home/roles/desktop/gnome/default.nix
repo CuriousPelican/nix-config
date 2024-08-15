@@ -16,30 +16,30 @@ in {
     services.custom.kdeconnect.enable = lib.mkForce false;
 
     home.packages = with pkgs; [
-      gnome.gnome-tweaks
+      gnome-tweaks
+      dconf-editor
 
-      gnomeExtensions.user-themes
-      gnomeExtensions.space-bar
-      gnomeExtensions.hibernate-status-button
-      gnomeExtensions.forge
-      gnomeExtensions.appindicator
-      gnomeExtensions.just-perfection
-      gnomeExtensions.pano
-      gnomeExtensions.search-light
+      gnomeExtensions.forge # tiling window manager
+      gnomeExtensions.appindicator # systray icons
+      # gnomeExtensions.just-perfection # many custom settings
       gnomeExtensions.gsconnect
       gnomeExtensions.caffeine
-      gnomeExtensions.launch-new-instance
+      gnomeExtensions.clipboard-indicator
+      
+      # installed with gnome-shell-extensions
+      # gnomeExtensions.launch-new-instance
+      # gnomeExtensions.user-themes
     ];
 
     dconf.settings = {
-      "org/gnome/desktop/applications/terminal" = {
-        exec = "${pkgs.foot}/bin/foot";
-      };
-
       "org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0" = {
         binding = "<Super>Return";
-        command = "foot";
+        command = config.system.xdg.terminal;
         name = "Open Terminal";
+      };
+
+      "com/github/stunkymonkey/nautilus-open-any-terminal" = {
+        terminal = config.system.xdg.terminal;
       };
 
       "org/gnome/desktop/interface" = {
@@ -50,46 +50,17 @@ in {
         disable-user-extensions = false;
 
         enabled-extensions = [
-          "user-theme@gnome-shell-extensions.gcampax.github.com"
-          "launch-new-instance@gnome-shell-extensions.gcampax.github.com"
-          "space-bar@luchrioh"
-          "hibernate-status@dromi"
-          "appindicatorsupport@rgcjonas.gmail.com"
           "forge@jmmaranan.com"
-          # "just-perfection-desktop@just-perfection"
-          "pano@elhan.io"
-          "search-light@icedman.github.com"
+          "appindicatorsupport@rgcjonas.gmail.com"
           "gsconnect@andyholmes.github.io"
           "caffeine@patapon.info"
+          "clipboard-indicator@tudmotu.com"
+          "user-theme@gnome-shell-extensions.gcampax.github.com" # default with stylix
         ];
       };
 
       "org/gnome/shell/extensions/appindicator" = {
         legacy-tray-enabled = true;
-      };
-
-      "org/gnome/desktop/wm/preferences" = {
-        focus-mode = "sloppy";
-      };
-
-      "org/gnome/desktop/wm/keybindings" = {
-        close = ["<Super>q"];
-      };
-
-      "com/github/stunkymonkey/nautilus-open-any-terminal" = {
-        terminal = "wezterm";
-      };
-
-      "org/gnome/shell/keybindings/toggle-application-view" = {
-        "@as" = [];
-      };
-
-      # "org/gnome/desktop/background" = {
-      #   picture-uri-dark = "file:///${pkgs.nixicle.wallpapers.Kurzgesagt-Galaxy_2}";
-      # };
-
-      "org/gnome/shell/extensions/search-light" = {
-        shortcut-search = ["<Super>b"];
       };
     };
   };

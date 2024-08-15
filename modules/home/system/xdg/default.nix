@@ -106,8 +106,9 @@ with lib.custom; let
     "x-www-browser" = browser;
   };
 in {
-  options.system.xdg = {
+  options.system.xdg = with types; {
     enable = mkEnableOption "Wether or not to manage xdg env, dirs & default apps.";
+    terminal = mkOpt str "kitty" "Name of default terminal emulator command.";
   };
 
   config = mkIf cfg.enable {
