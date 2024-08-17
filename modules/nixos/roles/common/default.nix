@@ -29,6 +29,10 @@ in {
       ssh.enable = true;
     };
 
+    services = {
+      locate.enable = true;
+    };
+
     system = {
       boot.enable = true;
       env.enable = true;

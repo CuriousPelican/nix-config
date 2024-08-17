@@ -16,9 +16,9 @@ in {
     programs.mangohud = {
       enable = true;
       enableSessionWide = true;
-      # TODO: move here config from fedora
       settings = {
-        cpu_load_change = true;
+        fps_limit = [120 90 60 0];
+        toggle_fps_limit = "f3";
       };
     };
   };

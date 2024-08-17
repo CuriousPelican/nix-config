@@ -8,11 +8,12 @@ with lib.custom; let
   cfg = config.system.xdg;
 
   # Where are stored .desktop & mimeapps lists https://wiki.archlinux.org/title/XDG_MIME_Applications#mimeapps.list
+  # remember to check $XDG_CONFIG_HOME/mimeapps.list to potentially update this file
   browser = [ "firefox.desktop" ];
-  editor = [ "vscodium.desktop" ];
+  editor = [ "codium.desktop" ]; # unsure
   excel = [ "libreoffice-calc.desktop" ];
-  fileManager = [ "nautilus.desktop" ];
-  image = [ "loupe.desktop" ];
+  fileManager = [ "nautilus.desktop" ]; # unsure, try org.gnome.Nautilus.desktop
+  image = [ "loupe.desktop" ]; # unsure, try org.gnome.TextEditor.desktop
   mail = [ "thunderbird.desktop" ];
   powerpoint = [ "libreoffice-impress.desktop" ];
   terminal = [
@@ -115,7 +116,7 @@ in {
     xdg = {
       # enable following env
       # XDG_CACHE_HOME = xdg.cacheHome;
-      # XDG_CONFIG_HOME = xdg.configHome;
+      # XDG_CONFIG_HOME = xdg.configHome; (~/.config by default)
       # XDG_DATA_HOME = xdg.dataHome;
       # XDG_STATE_HOME = xdg.stateHome;
       enable = true;

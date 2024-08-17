@@ -8,10 +8,9 @@ Feel free to gather inspiration from it (and from the repos I used as inspiratio
 #### Short-term
 - see if gnome dconf working
 - see if user assertion working
-- mangohud config (fed)
-- xdg default apps (verify there https://wiki.archlinux.org/title/XDG_MIME_Applications#mimeapps.list) (fed)
+- mangohud config (check if default good, otherwise copy from fed)
+- xdg default apps (check if working) (fed)
 - devenv / direnv
-- wallpapers
 
 #### Long-term
 - disko
