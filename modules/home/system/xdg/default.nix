@@ -10,10 +10,10 @@ with lib.custom; let
   # Where are stored .desktop & mimeapps lists https://wiki.archlinux.org/title/XDG_MIME_Applications#mimeapps.list
   # remember to check $XDG_CONFIG_HOME/mimeapps.list to potentially update this file
   browser = [ "firefox.desktop" ];
-  editor = [ "codium.desktop" ]; # unsure
+  editor = [ "codium.desktop" ];
   excel = [ "libreoffice-calc.desktop" ];
-  fileManager = [ "org.gnome.Nautilus.desktop" ]; # unsure
-  image = [ "org.gnome.Loupe.desktop" ]; # unsure
+  fileManager = [ "org.gnome.Nautilus.desktop" ];
+  image = [ "org.gnome.Loupe.desktop" ];
   mail = [ "thunderbird.desktop" ];
   powerpoint = [ "libreoffice-impress.desktop" ];
   terminal = [

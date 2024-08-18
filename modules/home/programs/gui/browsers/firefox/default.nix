@@ -4,7 +4,7 @@
   config,
   ...
 }:
-with lib; 
+with lib;
 with lib.custom; let
   cfg = config.programs.gui.browsers.firefox;
 in {
@@ -29,11 +29,14 @@ in {
 
     policies = mkOpt attrs {
       DisableFirefoxStudies = true;
+      DisableFirefoxAccounts = true;
       DisablePocket = true;
       DisableTelemetry = true;
       FirefoxHome = {
         Pocket = false;
+        SponsoredPocket = false;
         Snippets = false;
+        SponsoredTopSites = false;
       };
       PasswordManagerEnabled = false;
       UserMessaging = {
@@ -44,6 +47,10 @@ in {
       ExtensionSettings = {
         "ebay@search.mozilla.org".installation_mode = "blocked";
         "amazondotcom@search.mozilla.org".installation_mode = "blocked";
+        "bing@search.mozilla.org".installation_mode = "blocked";
+        "wikipedia@search.mozilla.org".installation_mode = "blocked";
+        "qwant@search.mozilla.org".installation_mode = "blocked";
+        "google@search.mozilla.org".installation_mode = "blocked";
       };
     } "Policies to apply to firefox";
   };
@@ -51,17 +58,19 @@ in {
   config = mkIf cfg.enable {
     programs.firefox = {
       enable = true;
-      
+
       # Applied to all profiles, https://mozilla.github.io/policy-templates
       inherit (cfg) policies;
 
       profiles.default = {
+        isDefault = false;
         id = 0; # default & enforce default profile
         name = "Default";
         inherit (cfg) extensions search;
       };
-      
+
       profiles.betterfox = {
+        isDefault = true;
         id = 1;
         name = "Betterfox";
         inherit (cfg) extensions search;

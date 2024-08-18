@@ -24,20 +24,22 @@ in {
         experimental-features = lib.mkForce ["nix-command" "flakes"];
 #        system-features = ["kvm" "big-parallel" "nixos-test" "benchmark"]; # default
       };
-      
+
       gc = {
         automatic = cfg.gcEnable;
         dates = "weekly";
         options = "--delete-older-than ${cfg.gcTime}";
       };
     };
-    
-    system.autoUpgrade.channel = "https://nixos.org/channels/nixos-unstable/";
-    
-    home-manager = {
-      # enables backing up existing files instead of erroring if conflicts exist
-      backupFileExtension = "hm.old";
 
+    system.autoUpgrade.channel = "https://nixos.org/channels/nixos-unstable/";
+
+
+    # enables backing up existing files instead of erroring if conflicts exist
+    home-manager.backupFileExtension = "backup";
+    environment.sessionVariables.HOME_MANAGER_BACKUP_EXT = "backup";
+
+    home-manager = {
       useGlobalPkgs = true; # default with snowfall-lib v3
       useUserPackages = true; # install user pkgs to /etc/profiles (same location as users.users.<name>.packages)
     };

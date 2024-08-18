@@ -15,7 +15,9 @@ in {
   config = mkIf cfg.enable {
     programs.kitty = {
       enable = true;
-      
+
+      shellIntegration.enableFishIntegration = true;
+
       # https://sw.kovidgoyal.net/kitty/conf/#keyboard-shortcuts & khanelinix
       keybindings = { };
 
@@ -24,7 +26,7 @@ in {
         window_padding_width = 10;
         scrollback_lines = 5000;
         show_hyperlink_targets = "no";
-        enable_audio_bell = "yes";
+        #enable_audio_bell = "yes";
         #copy_on_select = "clipboard";
       }
       // lib.optionalAttrs pkgs.stdenv.isDarwin {

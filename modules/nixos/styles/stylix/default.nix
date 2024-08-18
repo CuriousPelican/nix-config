@@ -17,7 +17,7 @@ in {
   options.styles.stylix = with types; {
     enable = mkEnableOption "Enable stylix.";
     base16Theme = mkOpt str "catppuccin-mocha.yaml" "Base16 theme to apply."; # https://github.com/tinted-theming/schemes/tree/spec-0.11/base16
-    wallpaper = mkOpt str "3kitty.jpg" "Name of the image to choose for the wallpaper.";
+    wallpaper = mkOpt str "palette.jpg" "Name of the image to choose for the wallpaper.";
   };
 
   imports = with inputs; [

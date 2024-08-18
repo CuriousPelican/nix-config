@@ -13,11 +13,10 @@ in {
   };
 
   config = mkIf cfg.enable {
-    programs.cli.tools = {
-      bottom.enable = true;
-    };
-  
+    programs.cli.tools.bottom.enable = true;
+
     home.packages = with pkgs; [
+      #bottom
       corectrl
       kdiskmark
       mission-center

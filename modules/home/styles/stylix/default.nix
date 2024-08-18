@@ -1,4 +1,4 @@
-# WARNING /!\ Edit home-manager module in the same way /!\
+# WARNING /!\ Edit nixos module in the same way /!\
 
 # See there: https://github.com/danth/stylix/blob/b9de20c76e8d5c13cf2304d23cf589803c311670/docs/src/installation.md#home-manager
 # TODO: shared module as in https://github.com/khaneliman/khanelinix/blob/c0657980649e3085580f86ae1ba151b0c1a3111d/modules/nixos/nix/default.nix#L13
@@ -17,7 +17,7 @@ in {
   options.styles.stylix = with types; {
     enable = mkEnableOption "Enable stylix.";
     base16Theme = mkOpt str "catppuccin-mocha.yaml" "Base16 theme to apply."; # https://github.com/tinted-theming/schemes/tree/spec-0.11/base16
-    wallpaper = mkOpt str "3kitty.jpg" "Name of the image to choose for the wallpaper.";
+    wallpaper = mkOpt str "palette.jpg" "Name of the image to choose for the wallpaper.";
   };
 
   imports = with inputs; [
