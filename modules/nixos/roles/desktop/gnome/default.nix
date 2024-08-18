@@ -28,7 +28,7 @@ in {
         core-utilities.enable = true; # default, gnome softwares (enables gnome-software if flatpak enabled)
       };
     };
-    
+
     environment.gnome.excludePackages = with pkgs.gnome; [
       pkgs.gnome-tour # tuto
       pkgs.geary # email reader

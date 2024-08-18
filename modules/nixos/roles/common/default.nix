@@ -20,7 +20,7 @@ in {
         nom.enable = true;
       };
     };
-  
+
     hardware = {
       networking.enable = true;
     };
@@ -36,7 +36,6 @@ in {
 
     system = {
       boot.enable = true;
-      env.enable = true;
       fonts.enable = true;
       locale.enable = true;
       nix.enable = true;
