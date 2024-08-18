@@ -6,9 +6,9 @@
 }:
 with lib;
 with lib.custom; let
-  cfg = config.programs.gui.anytype;
+  cfg = config.programs.gui.bitwarden;
 in {
-  options.programs.gui.anytype = {
+  options.programs.gui.bitwarden = {
     enable = mkEnableOption "Enable bitwarden desktop client.";
   };
 

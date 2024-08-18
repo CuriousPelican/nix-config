@@ -6,6 +6,8 @@ Feel free to gather inspiration from it (and from the repos I used as inspiratio
 ## TODO
 
 #### Short-term
+- Why is there chromium & brave without extensions
+- Build fails with Rust 1.8.0 (E0282), wait for fix (git delta, easyeffects)
 - see if gnome dconf working
 - see if user assertion working
 - mangohud config (check if default good, otherwise copy from fed)

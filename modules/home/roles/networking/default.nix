@@ -8,7 +8,7 @@ with lib;
 with lib.custom; let
   cfg = config.roles.networking;
 in {
-  options.roles.netwworking = {
+  options.roles.networking = {
     enable = mkEnableOption "Enable networking configuration";
   };
 

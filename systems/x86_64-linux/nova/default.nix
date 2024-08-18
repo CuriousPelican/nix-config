@@ -7,12 +7,12 @@
     ./hardware-configuration.nix
     # ./disks.nix
   ];
-  
+
   hardware.battery.enable = true;
-  
+
   roles = {
     gaming.enable = true;
-    
+
     desktop = {
       enable = true;
       gnome.enable = true;

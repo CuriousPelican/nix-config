@@ -15,7 +15,7 @@ in {
   config = mkIf cfg.enable {
     home.packages = with pkgs; [
       baobab
-      gnome.gnome-disk-utility
+      gnome-disk-utility
       gnome-firmware
       gparted
       rpi-imager

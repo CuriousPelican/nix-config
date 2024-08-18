@@ -12,7 +12,7 @@ in {
   options.hardware.audio = with types; {
     enable = mkEnableOption "Enable or disable hardware audio support.";
     # great gaming headsets support https://github.com/Sapd/HeadsetControl/
-    noisetorch = mkEnableOption "Enable or disable noisetorch."
+    noisetorch = mkEnableOption "Enable or disable noisetorch.";
   };
 
   config = mkIf cfg.enable {
@@ -27,6 +27,6 @@ in {
       wireplumber.enable = true;
     };
     # Noise Supression Application for PulseAudio or Pipewire
-    programs.noisetorch.enable = cfg.controlSoftware;
+    programs.noisetorch.enable = cfg.noisetorch;
   };
 }

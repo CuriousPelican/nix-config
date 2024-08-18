@@ -20,7 +20,8 @@ in {
       userEmail = cfg.email;
 
       delta = {
-        enable = true;
+        # TODO: wait for 0.18 fixing E0282 (build failure with rust 1.80)
+        enable = false;
         options = {
           #dark = true;
           #features = mkForce "decorations side-by-side navigate";

@@ -67,7 +67,7 @@ in
         "editor.formatOnPaste" = true;
         "editor.formatOnSave" = true;
         "editor.formatOnType" = false;
-        "editor.insertSpaces": true,
+        "editor.insertSpaces" = true;
         "editor.tabSize" = 2;
 
         # Terminal

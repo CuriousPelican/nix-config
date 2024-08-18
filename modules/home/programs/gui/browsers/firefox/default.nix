@@ -4,16 +4,18 @@
   config,
   ...
 }:
-with lib; let
+with lib; 
+with lib.custom; let
   cfg = config.programs.gui.browsers.firefox;
 in {
-  options.programs.gui.browsers.firefox = {
+  options.programs.gui.browsers.firefox = with types; {
     enable = mkEnableOption "Wether or not to enable firefox browser.";
 
     search = mkOpt attrs {
       default = "DuckDuckGo";
       privateDefault = "DuckDuckGo";
       force = true;
+    } "Search configuration";
 
     # TODO: add extensions config files with home.file or xdg.configFile
     extensions = mkOpt (listOf package) (with pkgs.nur.repos.rycee.firefox-addons; [
@@ -42,7 +44,6 @@ in {
       ExtensionSettings = {
         "ebay@search.mozilla.org".installation_mode = "blocked";
         "amazondotcom@search.mozilla.org".installation_mode = "blocked";
-        };
       };
     } "Policies to apply to firefox";
   };
@@ -55,16 +56,20 @@ in {
       inherit (cfg) policies;
 
       profiles.default = {
+        id = 0; # default & enforce default profile
         name = "Default";
-        inherit (cfg) extraConfig extensions search;
+        inherit (cfg) extensions search;
       };
       
       profiles.betterfox = {
+        id = 1;
         name = "Betterfox";
-        inherit (cfg) extraConfig extensions search;
-        extraConfig = ''
-          ${builtins.readFile "./betterfox_user.js"}
-        '';
+        inherit (cfg) extensions search;
+        extraConfig = builtins.readFile ./betterfox_user.js;
+        #extraConfig = ''
+        #  ${builtins.readFile ./betterfox_user.js}
+        #'';
+      };
     };
   };
 }

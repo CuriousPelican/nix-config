@@ -14,6 +14,7 @@ in {
 
   config = mkIf cfg.enable {
     programs = {
+      dconf.enable = mkDefault true;
       cli = {
         nh.enable = true;
         nom.enable = true;

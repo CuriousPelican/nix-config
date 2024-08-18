@@ -17,7 +17,7 @@ in {
       enable = true;
       
       # https://sw.kovidgoyal.net/kitty/conf/#keyboard-shortcuts & khanelinix
-      keybindings = { }
+      keybindings = { };
 
       # https://sw.kovidgoyal.net/kitty/conf/
       settings = {

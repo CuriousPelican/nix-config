@@ -17,7 +17,7 @@ in {
       editors.vim.enable = true;
       emulators.kitty.enable = true;
       shells.fish.enable = true;
-      
+
       tools = {
         bat.enable = true;
         comma.enable = true;
@@ -30,18 +30,17 @@ in {
         zoxide.enable = true;
       };
     };
-  
+
     security = {
       sops.enable = true;
       ssh.enable = true;
     };
 
     styles.stylix.enable = true;
-    
+
     system = {
       nix.enable = true;
       substituters.enable = true;
-      xdg.enable = true;
     };
   };
 }

@@ -12,8 +12,8 @@ with lib.custom; let
   browser = [ "firefox.desktop" ];
   editor = [ "codium.desktop" ]; # unsure
   excel = [ "libreoffice-calc.desktop" ];
-  fileManager = [ "nautilus.desktop" ]; # unsure, try org.gnome.Nautilus.desktop
-  image = [ "loupe.desktop" ]; # unsure, try org.gnome.TextEditor.desktop
+  fileManager = [ "org.gnome.Nautilus.desktop" ]; # unsure
+  image = [ "org.gnome.Loupe.desktop" ]; # unsure
   mail = [ "thunderbird.desktop" ];
   powerpoint = [ "libreoffice-impress.desktop" ];
   terminal = [
@@ -26,7 +26,7 @@ with lib.custom; let
   # XDG MIME types
   associations = {
     "application/json" = editor;
-    "application/pdf" = browser
+    "application/pdf" = browser;
     "application/rss+xml" = editor;
     "application/vnd.ms-excel" = excel;
     "application/vnd.ms-powerpoint" = powerpoint;

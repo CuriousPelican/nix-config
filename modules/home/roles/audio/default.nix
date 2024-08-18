@@ -14,7 +14,7 @@ in {
 
   config = mkIf cfg.enable {
     services.custom.easyeffects.enable = true;
-  
+
     home.packages = with pkgs; [
       helvum
       pavucontrol

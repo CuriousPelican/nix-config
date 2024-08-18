@@ -4,7 +4,7 @@
   lib,
   ...
 }:
-with lib; let
+with lib;
 with lib.custom; let
   cfg = config.roles.desktop;
 in {
@@ -24,16 +24,19 @@ in {
       office.enable = true;
       video.enable = true;
     };
-    
-    programs = {
-      anytype.enable = true,
+
+    programs.gui = {
+      anytype.enable = true;
       bitwarden.enable = true;
       browsers = {
         firefox.enable = true;
         brave.enable = true;
       };
     };
-    
-    services.custom.kdeconnect.enable = true;
+
+    # TODO: move to DE specific ?
+    # services.custom.kdeconnect.enable = true;
+
+    system.xdg.enable = true;
   };
 }

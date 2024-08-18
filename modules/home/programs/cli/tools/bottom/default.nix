@@ -4,7 +4,7 @@
   ...
 }:
 with lib;
-with lib.nixicle; let
+with lib.custom; let
   cfg = config.programs.cli.tools.bottom;
 in {
   options.programs.cli.tools.bottom = {

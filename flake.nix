@@ -2,7 +2,7 @@
   description = "Curious Pelican's dotfiles";
 
   inputs = {
-  
+
     ################################ Core ################################
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     home-manager = {
@@ -20,7 +20,7 @@
       url = "github:snowfallorg/lib";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    
+
     ################################ Secrets ################################
     sops-nix = {
       url = "github:mic92/sops-nix";
@@ -48,7 +48,7 @@
       url = "https://flakehub.com/f/Svenum/Solaar-Flake/*.tar.gz"; # latest stable version
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    
+
     ################################ Deployment, boot, disks ################################
 #    deploy-rs = {
 #      url = "github:serokell/deploy-rs";
@@ -68,7 +68,7 @@
     ################################ Style ################################
     stylix.url = "github:danth/stylix";
     # catppuccin.url = "github:catppuccin/nix"; # seems useless as a package with stylix
-    
+
     ################################ Misc ################################
     nix-gaming.url = "github:fufexan/nix-gaming";
     nix-index-database = {

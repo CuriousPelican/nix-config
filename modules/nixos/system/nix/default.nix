@@ -35,6 +35,9 @@ in {
     system.autoUpgrade.channel = "https://nixos.org/channels/nixos-unstable/";
     
     home-manager = {
+      # enables backing up existing files instead of erroring if conflicts exist
+      backupFileExtension = "hm.old";
+
       useGlobalPkgs = true; # default with snowfall-lib v3
       useUserPackages = true; # install user pkgs to /etc/profiles (same location as users.users.<name>.packages)
     };
