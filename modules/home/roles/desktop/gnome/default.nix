@@ -25,6 +25,7 @@ in {
       gnomeExtensions.gsconnect
       gnomeExtensions.caffeine
       gnomeExtensions.clipboard-indicator
+      gnomeExtensions.hide-universal-access # hide accessibility icon from bar (due to font scaling)
 
       # installed with gnome-shell-extensions
       # gnomeExtensions.launch-new-instance
@@ -41,8 +42,8 @@ in {
       };
 
       "org/gnome/mutter".experimental-features = [ "scale-monitor-framebuffer" ];
-      #"org/gnome/desktop/interface".scaling-factor = 2;
-      "org/gnome/desktop/interface".text-scaling-factor = 1.3;
+      "org/gnome/desktop/interface".scaling-factor = 1.5;
+      "org/gnome/desktop/interface".text-scaling-factor = 1.15;
 
       "org/gnome/shell" = {
         disable-user-extensions = false;
@@ -53,6 +54,7 @@ in {
           "gsconnect@andyholmes.github.io"
           "caffeine@patapon.info"
           "clipboard-indicator@tudmotu.com"
+          "hide-universal-access@akiirui.github.io"
           "user-theme@gnome-shell-extensions.gcampax.github.com" # default with stylix
         ];
       };

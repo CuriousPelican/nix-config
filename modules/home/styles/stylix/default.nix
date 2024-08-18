@@ -37,7 +37,7 @@ in {
       cursor = {
         name = "Bibata-Modern-Classic";
         package = pkgs.bibata-cursors;
-        size = 32;
+        size = 24;
       };
 
       fonts = {
