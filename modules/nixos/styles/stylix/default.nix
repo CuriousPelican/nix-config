@@ -17,7 +17,7 @@ in {
   options.styles.stylix = with types; {
     enable = mkEnableOption "Enable stylix.";
     base16Theme = mkOpt str "catppuccin-mocha.yaml" "Base16 theme to apply."; # https://github.com/tinted-theming/schemes/tree/spec-0.11/base16
-    wallpaper = mkOpt str "palette.jpg" "Name of the image to choose for the wallpaper.";
+    wallpaper = mkOpt str "kurzgesagt-baby-star.jpg" "Name of the image to choose for the wallpaper.";
   };
 
   imports = with inputs; [
@@ -37,7 +37,7 @@ in {
       cursor = {
         name = "Bibata-Modern-Classic";
         package = pkgs.bibata-cursors;
-        size = 24;
+        size = 32;
       };
 
       fonts = {
@@ -63,7 +63,7 @@ in {
           name = "Noto Color Emoji";
         };
       };
-      
+
       # stylix needs to be a NixOS + home-manager module because options differ (eg: boot-related only in NixOS module)
       # disable link with home manager config
       # only works if home-manager isn't installed as standalone

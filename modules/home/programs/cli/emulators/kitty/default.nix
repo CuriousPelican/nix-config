@@ -16,13 +16,12 @@ in {
     programs.kitty = {
       enable = true;
 
-      shellIntegration.enableFishIntegration = true;
-
       # https://sw.kovidgoyal.net/kitty/conf/#keyboard-shortcuts & khanelinix
       keybindings = { };
 
       # https://sw.kovidgoyal.net/kitty/conf/
       settings = {
+        shell = config.system.xdg.shell;
         window_padding_width = 10;
         scrollback_lines = 5000;
         show_hyperlink_targets = "no";

@@ -25,19 +25,13 @@ in {
       gnomeExtensions.gsconnect
       gnomeExtensions.caffeine
       gnomeExtensions.clipboard-indicator
-      
+
       # installed with gnome-shell-extensions
       # gnomeExtensions.launch-new-instance
       # gnomeExtensions.user-themes
     ];
 
     dconf.settings = {
-      "org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0" = {
-        binding = "<Super>Return";
-        command = config.system.xdg.terminal;
-        name = "Open Terminal";
-      };
-
       "com/github/stunkymonkey/nautilus-open-any-terminal" = {
         terminal = config.system.xdg.terminal;
       };
@@ -46,11 +40,15 @@ in {
         enable-hot-corners = false;
       };
 
+      "org/gnome/mutter".experimental-features = [ "scale-monitor-framebuffer" ];
+      #"org/gnome/desktop/interface".scaling-factor = 2;
+      "org/gnome/desktop/interface".text-scaling-factor = 1.0;
+
       "org/gnome/shell" = {
         disable-user-extensions = false;
 
         enabled-extensions = [
-          "forge@jmmaranan.com"
+          #"forge@jmmaranan.com"
           "appindicatorsupport@rgcjonas.gmail.com"
           "gsconnect@andyholmes.github.io"
           "caffeine@patapon.info"

@@ -105,11 +105,33 @@ with lib.custom; let
     "x-scheme-handler/webcal" = mail;
     "x-scheme-handler/webcals" = mail;
     "x-www-browser" = browser;
+    "image/png" = image;
+    "image/gif" = image;
+    "image/webp" = image;
+    "image/tiff" = image;
+    "image/x-tga" = image;
+    "image/vnd-ms.dds" = image;
+    "image/x-dds" = image;
+    "image/bmp" = image;
+    "image/vnd.microsoft.icon" = image;
+    "image/vnd.radiance" = image;
+    "image/x-exr" = image;
+    "image/x-portable-bitmap" = image;
+    "image/x-portable-graymap" = image;
+    "image/x-portable-pixmap" = image;
+    "image/x-portable-anymap" = image;
+    "image/x-qoi" = image;
+    "image/svg+xml" = image;
+    "image/svg+xml-compressed" = image;
+    "image/avif" = image;
+    "image/heic" = image;
+    "image/jxl" = image;
   };
 in {
   options.system.xdg = with types; {
     enable = mkEnableOption "Wether or not to manage xdg env, dirs & default apps.";
     terminal = mkOpt str "kitty" "Name of default terminal emulator command.";
+    shell = mkOpt str "fish" "Name of the default shell command.";
   };
 
   config = mkIf cfg.enable {

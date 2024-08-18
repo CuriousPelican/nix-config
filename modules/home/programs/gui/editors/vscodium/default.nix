@@ -42,6 +42,19 @@ in
         yzhang.markdown-all-in-one
       ];
 
+      keybindings = [
+        {
+          key = "ctrl+tab";
+          command = "workbench.action.nextEditor";
+          when = "!activeEditorGroupEmpty";
+        }
+        {
+          key = "ctrl+shift+tab";
+          command = "workbench.action.previousEditor";
+          when = "!activeEditorGroupEmpty";
+        }
+      ];
+
       userSettings = mkIf cfg.declarativeConfig {
         # Color theme
         #"workbench.colorTheme" = "Catppuccin Mocha";
@@ -71,7 +84,7 @@ in
 
         # Terminal
         "terminal.integrated.cursorBlinking" = true;
-        #"terminal.integrated.defaultProfile.linux" = "fish";
+        "terminal.integrated.defaultProfile.linux" = config.system.xdg.shell;
       };
     };
   };

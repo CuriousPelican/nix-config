@@ -26,15 +26,15 @@ in {
       # home = "/home/${cfg.name}";
       # group = "users";
       # createHome = true;
-      
+
       # Already set with extraOptions
       # inherit (cfg) uid;
       # or (useless since the default is already null)
       # uid = if (cfg.uid != null) then cfg.uid else null;
       # edit: Warning ! Probably doesn't work - see manual
-        
+
       inherit (cfg) name;
-      
+
       hashedPasswordFile = config.sops.secrets."hashedPass/${cfg.name}".path;
 
       extraGroups = [
