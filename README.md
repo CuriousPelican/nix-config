@@ -7,15 +7,14 @@ Feel free to gather inspiration from it (and from the repos I used as inspiratio
 
 #### Short-term
 
-- dark theme
 - Build fails with Rust 1.8.0 (E0282), wait for fix (git delta, easyeffects)
-- xdg default apps (check if working) (fed)
 - devenv / direnv
 
 #### Long-term
 
 - disko
 - hyprland
+- thunar
 - topology & snowflake docs
 - improve this readme
 

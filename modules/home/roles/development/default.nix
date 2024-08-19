@@ -17,11 +17,15 @@ in {
       cli.tools = {
         lazygit.enable = true;
       };
-      
+
       gui.editors.vscodium = {
         enable = true;
         declarativeConfig = true;
       };
+    };
+
+    home.packages = with pkgs; {
+      devenv
     };
   };
 }

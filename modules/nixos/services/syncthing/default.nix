@@ -27,7 +27,6 @@ in {
 
       overrideDevices = false;
       overrideFolders = false;
-      };
     };
   };
 }
