@@ -18,7 +18,7 @@ in {
       enable = true;
       clean.enable = true;
       clean.extraArgs = "--keep-since 7d --keep 7"; # nh clean all (keep at least X and all aged less than Y)
-      flake = "/home/${config.user.name}/nix-config/";
+      flake = "/home/${config.user.name}/.nix-config/";
     };
   };
 

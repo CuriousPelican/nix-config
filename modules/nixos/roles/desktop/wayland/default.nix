@@ -5,9 +5,9 @@
 }:
 with lib;
 with lib.custom; let
-  cfg = config.roles.desktop;
+  cfg = config.roles.desktop.wayland;
 in {
-  options.roles.desktop = {
+  options.roles.desktop.wayland = {
     enable = mkEnableOption "Enable desktop configuration.";
   };
 
