@@ -28,6 +28,11 @@ in {
         url_style = "straight";
         copy_on_select = "clipboard";
 
+        # Bell
+        visual_bell_duration = "0.0";
+        enable_audio_bell = "yes";
+        bell_on_tab = "yes";
+
         # Window
         remember_window_size = "yes";
         initial_window_width = "90c";
