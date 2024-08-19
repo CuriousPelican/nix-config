@@ -6,15 +6,14 @@ Feel free to gather inspiration from it (and from the repos I used as inspiratio
 ## TODO
 
 #### Short-term
-- Why is there chromium & brave without extensions
+
+- dark theme
 - Build fails with Rust 1.8.0 (E0282), wait for fix (git delta, easyeffects)
-- see if gnome dconf working
-- see if user assertion working
-- mangohud config (check if default good, otherwise copy from fed)
 - xdg default apps (check if working) (fed)
 - devenv / direnv
 
 #### Long-term
+
 - disko
 - hyprland
 - topology & snowflake docs
@@ -23,6 +22,7 @@ Feel free to gather inspiration from it (and from the repos I used as inspiratio
 ## Topology
 
 #### NixOS-side Software
+
 - Gaming-related (steam, xpadneo, xone)
 - Syncthing
 - Tailscale
@@ -32,7 +32,6 @@ Feel free to gather inspiration from it (and from the repos I used as inspiratio
 
 ## Adding new device
 
-**Automation possible with authkey**
 - tailscale login --login-server=https://...
 - tailscale up & 100.100.100.100
 
@@ -46,4 +45,3 @@ Feel free to gather inspiration from it (and from the repos I used as inspiratio
 - Haseeb Majid's snowfall dotfiles: https://gitlab.com/hmajid2301/dotfiles
 - Khaneliman's snowfall dotfiles: https://github.com/khaneliman/khanelinix/
 - IogaMaster's snowfall dotfiles: https://github.com/IogaMaster/dotfiles
-

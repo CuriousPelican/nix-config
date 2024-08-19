@@ -19,6 +19,8 @@ in {
       settings = {
         fps_limit = [120 90 60 0];
         toggle_fps_limit = "f3";
+        position = "top-left";
+        toggle_hud = "Shift_R+F12"
       };
     };
   };

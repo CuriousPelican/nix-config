@@ -15,7 +15,7 @@ in {
     programs.chromium = {
       enable = true;
       package = pkgs.brave;
-      
+
       # TODO: add extensions config files with home.file or xdg.configFile
       extensions = [
         { id = "nngceckbapebfimnlniiiahkandclblb"; } # bitwarden

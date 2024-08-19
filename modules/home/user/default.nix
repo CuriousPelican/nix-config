@@ -21,7 +21,9 @@ in {
     name = mkOpt (nullOr str) config.snowfallorg.user.name "The user account.";
   };
 
-  config = mkIf cfg.enable { # mkMerge needed for assertions ?
+  config = mkIf cfg.enable {
+    # mkMerge not needed for assertions , eg there:
+    # https://github.com/NixOS/nixpkgs/blob/c0b21d95cbef08ad861587042456321a4853a6a7/nixos/modules/services/x11/xfs.nix#L33
     assertions = [
       {
         assertion = cfg.name != null;
