@@ -108,6 +108,10 @@
 
       systems.modules.nixos = with inputs; [
         disko.nixosModules.disko
+        # with snowfall-lib, home-manager can be used as a NixOS module and standalone
+        # this module enables a home-manager update with a system update
+        # see there: https://snowfall.org/reference/lib/#home-manager
+        home-manager.nixosModules.home-manager
       ];
 
 #      homes.modules = with inputs; [ ];

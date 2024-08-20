@@ -1,7 +1,7 @@
 # WARNING /!\ Edit home-manager module in the same way /!\
 
 # See there: https://github.com/danth/stylix/blob/b9de20c76e8d5c13cf2304d23cf589803c311670/docs/src/installation.md#home-manager
-# TODO: shared module as in https://github.com/khaneliman/khanelinix/blob/c0657980649e3085580f86ae1ba151b0c1a3111d/modules/nixos/nix/default.nix#L13
+# Eventual solution: shared module as in https://github.com/khaneliman/khanelinix/blob/c0657980649e3085580f86ae1ba151b0c1a3111d/modules/nixos/nix/default.nix#L13
 {
   options,
   config,
@@ -65,9 +65,8 @@ in {
       };
 
       # stylix needs to be a NixOS + home-manager module because options differ (eg: boot-related only in NixOS module)
-      # disable link with home manager config
-      # only works if home-manager isn't installed as standalone
-      # (which seems to be the case with snowfall-lib, see page, dotfiles & search homeConfigurations in docs)
+      # this option disables link with home manager config, a link only possible if home-manager isn't installed as standalone
+      # with snowfall-lib, home-manager can be used both as a NixOS module and standalone
       homeManagerIntegration.autoImport = false; # import the module in home-manager
       homeManagerIntegration.followSystem = false; # same options as system
     };

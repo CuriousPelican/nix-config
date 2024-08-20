@@ -25,12 +25,21 @@ in {
       };
     };
 
-    nix.registry = {
-      templates.flake = github:MordragT/nix-templates;
-    };
-
     home.packages = with pkgs; [
       devenv
     ];
+
+    nix.registry = {
+      dev.to = {
+        type = "github";
+        owner = "MordragT";
+        repo = "nix-templates";
+      };
+      devext.to = {
+        type = "github";
+        owner = "the-nix-way";
+        repo = "dev-templates";
+      };
+    };
   };
 }
