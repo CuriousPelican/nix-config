@@ -7,6 +7,7 @@
 with lib;
 with lib.custom; let
   cfg = config.programs.gui.browsers.firefox;
+  secretspath = builtins.toString inputs.mysecrets;
 in {
   options.programs.gui.browsers.firefox = with types; {
     enable = mkEnableOption "Wether or not to enable firefox browser.";
@@ -76,9 +77,10 @@ in {
         name = "Betterfox";
         inherit (cfg) extensions search;
         extraConfig = builtins.readFile ./betterfox_user.js;
-        #extraConfig = ''
-        #  ${builtins.readFile ./betterfox_user.js}
-        #'';
+        settings = {
+          "browser.bookmarks.file" = "${secretspath}/bookmarks.html";
+          "browser.places.importBookmarksHTML" = true;
+        };
       };
     };
   };

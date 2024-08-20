@@ -286,7 +286,7 @@ user_pref("browser.newtabpage.activity-stream.feeds.section.topstories", false);
 user_pref("browser.newtabpage.activity-stream.showSponsored", false); // Sponsored Stories
 
 // PREF: enable container tabs
-user_pref("privacy.userContext.enabled", true);
+// user_pref("privacy.userContext.enabled", true);
 
 // PREF: do not ask when saving files
 user_pref("browser.download.useDownloadDir", true);

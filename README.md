@@ -8,6 +8,9 @@ Feel free to gather inspiration from it (and from the repos I used as inspiratio
 #### Short-term
 
 - check if vscode jupyter installed other extensions
+- check if thunderbird still default
+- check if container tabs working (& edit betterfox)
+- check if bookmarks work
 - Build fails with Rust 1.8.0 (E0282), wait for fix (git delta, easyeffects)
 - devenv / direnv
 
