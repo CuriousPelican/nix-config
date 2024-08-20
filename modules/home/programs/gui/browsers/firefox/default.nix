@@ -25,6 +25,7 @@ in {
       sponsorblock
       return-youtube-dislikes
       addy_io
+      multi-account-containers
     ]) "Extensions to install";
 
     policies = mkOpt attrs {
