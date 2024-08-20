@@ -7,12 +7,15 @@ Feel free to gather inspiration from it (and from the repos I used as inspiratio
 
 #### Short-term
 
+- check if vscode jupyter installed other extensions
 - Build fails with Rust 1.8.0 (E0282), wait for fix (git delta, easyeffects)
 - devenv / direnv
 
 #### Long-term
 
 - disko
+- virtualization
+- libreoffice config
 - hyprland
 - thunar
 - topology & snowflake docs

@@ -29,15 +29,19 @@ in
         formulahendry.auto-rename-tag
         foxundermoon.shell-format
         # mkhl.direnv
-        ms-azuretools.vscode-docker
         ms-python.debugpy
         ms-python.python
         ms-python.vscode-pylance
+        ms-toolsai.jupyter
+        # See if installed
+        #ms-toolsai.vscode-jupyter-cell-tags
+        #ms-toolsai.vscode-jupyter-slideshow
+        #ms-toolsai.jupyter-renderers
+        #ms-toolsai.jupyter-keymap
         ms-vscode.cpptools
         ms-vsliveshare.vsliveshare
         redhat.vscode-yaml
         shardulm94.trailing-spaces
-        timonwong.shellcheck
         vscode-icons-team.vscode-icons
         yzhang.markdown-all-in-one
       ];
@@ -63,9 +67,6 @@ in
 
         # Formatters
         "editor.defaultFormatter" = "esbenp.prettier-vscode";
-        "[dockerfile]" = {
-          "editor.defaultFormatter" = "ms-azuretools.vscode-docker";
-        };
         "[shellscript]" = {
           "editor.defaultFormatter" = "foxundermoon.shell-format";
         };
@@ -81,6 +82,9 @@ in
         "editor.formatOnType" = false;
         "editor.insertSpaces" = true;
         "editor.tabSize" = 2;
+
+        # Disable welcom page
+        "workbench.startupEditor" = "None";
 
         # Terminal
         "terminal.integrated.cursorBlinking" = true;

@@ -29,14 +29,18 @@ in {
       };
     };
 
-    environment.gnome.excludePackages = with pkgs.gnome; [
-      pkgs.gnome-tour # tuto
-      pkgs.geary # email reader
+    environment.gnome.excludePackages = with pkgs; [
+      gnome-tour # tuto
+      geary # email reader
+      gnome-calendar
+      gnome-user-docs # help
+      gnome-contacts
       # already as home packages
-      pkgs.baobab
-      pkgs.gnome-text-editor
-      pkgs.loupe
-      pkgs.gnome-disk-utility
+      gnome-characters
+      baobab
+      gnome-text-editor
+      loupe
+      gnome-disk-utility
     ];
 
     services.udev.packages = with pkgs; [gnome.gnome-settings-daemon];

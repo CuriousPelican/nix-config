@@ -31,6 +31,8 @@ in {
     services.custom = {
       flatpak.enable = true;
 
+      samba.enable = true;
+
       syncthing.enable = true;
 
       tailscale.enable = true;
