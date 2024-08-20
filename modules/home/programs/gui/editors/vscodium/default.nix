@@ -20,7 +20,6 @@ in
       package = pkgs.vscodium;
 
       extensions = with pkgs.vscode-extensions; [
-        # arrterian.nix-env-selector
         bbenoist.nix
         # catppuccin.catppuccin-vsc
         christian-kohler.path-intellisense
@@ -28,16 +27,18 @@ in
         formulahendry.auto-close-tag
         formulahendry.auto-rename-tag
         foxundermoon.shell-format
-        # mkhl.direnv
+        mkhl.direnv
         ms-python.debugpy
         ms-python.python
         ms-python.vscode-pylance
         ms-toolsai.jupyter
+        
         # See if installed
         #ms-toolsai.vscode-jupyter-cell-tags
         #ms-toolsai.vscode-jupyter-slideshow
         #ms-toolsai.jupyter-renderers
         #ms-toolsai.jupyter-keymap
+        
         ms-vscode.cpptools
         ms-vsliveshare.vsliveshare
         redhat.vscode-yaml

@@ -15,6 +15,7 @@ in {
   config = mkIf cfg.enable {
     programs = {
       cli.tools = {
+        direnv.enable = true;
         lazygit.enable = true;
       };
 
@@ -22,6 +23,10 @@ in {
         enable = true;
         declarativeConfig = true;
       };
+    };
+
+    nix.registry = {
+      templates.flake = github:MordragT/nix-templates;
     };
 
     home.packages = with pkgs; [
