@@ -47,10 +47,12 @@ in {
         terminal = config.system.xdg.terminal;
       };
 
-      "org/gnome/desktop/interface" = {
-        enable-hot-corners = false;
-      };
+      "org/gnome/desktop/interface".enable-hot-corners = false;
 
+      # focus window when clicking on a file, link, ...
+      "org/gnome/desktop/wm/preferences".auto-raise= true;
+
+      # scaling
       "org/gnome/mutter".experimental-features = [ "scale-monitor-framebuffer" ];
       "org/gnome/desktop/interface".scaling-factor = 1.5;
       "org/gnome/desktop/interface".text-scaling-factor = 1.15;

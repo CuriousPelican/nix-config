@@ -116,7 +116,7 @@ with lib.custom; let
     "x-scheme-handler/about" = browser;
     "x-scheme-handler/anytype" = [ "anytype.desktop" ];
     "x-scheme-handler/chrome" = browser;
-    "x-scheme-handler/discord" = [ "discord.desktop" ];
+    "x-scheme-handler/discord" = [ "vesktop.desktop" ];
     "x-scheme-handler/ftp" = browser;
     "x-scheme-handler/http" = browser;
     "x-scheme-handler/https" = browser;
