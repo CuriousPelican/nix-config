@@ -79,6 +79,17 @@
 
 ## 🏠 Fleet
 
+| Hostname | Board                       | CPU                | RAM  | Primary GPU     | Role | OS  | State |
+| :------: | :-------------------------: | :----------------: | :--: | :-------------: | :--: | :-: | :---: |
+| `nova`   | Lenovo IdeaPad Pro 5 14AHP9 | AMD Ryzen 7 8845HS | 32GB | AMD Radeon 780M | 💻️   | ❄️  | ✅    |
+
+**Legend**
+
+- 🖥️ : Desktop
+- 💻️ : Laptop
+- ☁️ : Server
+
+
 ## 📱 Apps
 
 | Type           | Program      |
