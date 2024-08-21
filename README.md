@@ -28,22 +28,24 @@
 
 ## 🚀 Features
 
-## 💿 Usage & Installation
+- Structured to allow multiple **NixOS configurations** (for now, only managing one laptop)
+- Theming automated with **stylix**
+- **sops-nix** for secrets management with separate private repo to avoid [Harvest now, decrypt later attacks](https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later) (see [there](https://unmovedcentre.com/posts/secrets-management/) for an immensely useful tutorial)
+- Different environments like **hyprland** (W.I.P) and **gnome**
+- Declaratively managed **browser** and **editor**
 
-## 🏠 Fleet
+## ✅ TODO
 
-## 📱 Apps
-
-## 🖼️ Screenshots
-
-## TODO
-
-#### Short-term
+<details>
+  <summary>Short-term</summary>
 
 - Build fails with Rust 1.8.0 (E0282), wait for fix (git delta, easyeffects)
 - devenv / direnv
 
-#### Long-term
+</details>
+
+<details>
+  <summary>Long-term</summary>
 
 - disko
 - virtualization
@@ -53,9 +55,34 @@
 - topology & snowflake docs
 - improve this readme
 
-## Topology
+</details>
 
-#### NixOS-side Software
+## 💿 Usage & Installation
+
+<details>
+  <summary>Install</summary>
+
+</details>
+
+<details>
+  <summary>Post Install</summary>
+
+- `tailscale login --login-server=https://...`
+- `tailscale up` & 100.100.100.100
+
+- syncthing connect to other devices & add shares
+
+- pass manager: add user ssh & age keys
+- add to .sops.yaml the device host key (still [great tutorial](https://unmovedcentre.com/posts/secrets-management/#initializing-secrets-and-keys))
+
+</details>
+
+## 🏠 Fleet
+
+## 📱 Apps
+
+<details>
+  <summary>NixOS-side Software</summary>
 
 - Gaming-related (steam, xpadneo, xone)
 - Syncthing
@@ -64,15 +91,11 @@
 - nh, nom
 - sops, age, ssh-to-age
 
-## Adding new device
+</details>
 
-- tailscale login --login-server=https://...
-- tailscale up & 100.100.100.100
+## 🖼️ Screenshots
 
-- syncthing connect to other devices & add them to folders shares
-
-- pass manager: syncthing ID, user ssh & age keys
-- add to .sops.yaml host key
+## Topology
 
 ## 👥 Credits & Inspiration
 
