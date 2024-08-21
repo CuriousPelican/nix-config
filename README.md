@@ -33,6 +33,7 @@
 - **sops-nix** for secrets management with separate private repo to avoid [Harvest now, decrypt later attacks](https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later) (see [there](https://unmovedcentre.com/posts/secrets-management/) for an immensely useful tutorial)
 - Different environments like **hyprland** (W.I.P) and **gnome**
 - Declaratively managed **browser** and **editor**
+- DevShell templates and auto switching with **nix-direnv**
 
 ## ✅ TODO
 
@@ -40,7 +41,7 @@
 <summary>Short-term</summary><br>
 
 - Build fails with Rust 1.8.0 (E0282), wait for fix (git delta, easyeffects)
-- devenv / direnv
+- vencord
 
 </details>
 
@@ -48,6 +49,7 @@
 <summary>Long-term</summary><br>
 
 - disko
+- install & nixos-anywhere
 - virtualization
 - libreoffice config
 - hyprland
@@ -74,6 +76,18 @@
 
 - pass manager: add user ssh & age keys
 - add to .sops.yaml the device host key (still [great tutorial](https://unmovedcentre.com/posts/secrets-management/#initializing-secrets-and-keys))
+
+</details>
+
+<details>
+<summary>Development environments</summary><br>
+
+- List all registry entries: `nix registry list`
+- Included example devShells templates: `dev` (linked to [MordragT](https://github.com/MordragT/nix-templates) templates) and `devext` (linked to [the-nix-way](https://github.com/the-nix-way/dev-templates))
+- List all templates from `dev`: `nix flake show dev`
+- Use a template from `dev`: In dir, `nix flake init -t dev#<name>`
+- Allow direnv for this dir: In dir, `direnv allow`
+- Simply activate once the environment: `nix develop`
 
 </details>
 
