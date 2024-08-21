@@ -1,7 +1,30 @@
-# CuriousPelican's NixOS config
-
-Hi ! Welocme on my NixOS repo, containing all my [NixOS](https://nixos.org/manual/nixos/unstable/) & [home-manager](https://nix-community.github.io/home-manager/) configs (except secrets :p) managed through [snowfall-lib](https://snowfall.org/guides/lib/quickstart/).
-Feel free to gather inspiration from it (and from the repos I used as inspiration myself, see end of this readme) for your own config !
+<div align="center">
+  <img width="96" src="./images/nixos.png">
+  <h1> CuriousPelican's NixOS config </h1>
+  <img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/palette/macchiato.png" width="500" />
+  <p></p>
+  <a href="https://codeberg.org/CuriousPelican/nix-config/stars">
+    <img alt="Stargazers" src="https://img.shields.io/gitea/stars/CuriousPelican/nix-config?gitea_url=https%3A%2F%2Fcodeberg.org%2F&style=for-the-badge&labelColor=303446&color=f5bde6">
+  </a>
+  <a = href="https://codeberg.org/CuriousPelican/nix-config/issues">
+    <img alt="Issues" src="https://img.shields.io/gitea/issues/open/CuriousPelican/nix-config?gitea_url=https%3A%2F%2Fcodeberg.org%2F&style=for-the-badge&labelColor=303446&color=c6a0f6">
+  </a>
+  <a href="https://codeberg.org/CuriousPelican/nix-config/src/branch/main/LICENSE.md">
+    <img alt="License" src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=License&message=GPLv3&colorA=303446&colorB=f5a97f&logo=unlicense&logoColor=f5a97f"/>
+  </a>
+  <a href="https://nixos.wiki/wiki/Flakes" target="_blank">
+    <img alt="Nix Flakes Ready" src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=Nix%20Flakes&message=Ready&colorA=303446&colorB=91d7e3&logo=NixOS&logoColor=white">
+  </a>
+  <a href="https://github.com/snowfallorg/lib" target="_blank">
+    <img alt="Built With Snowfall" src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=Built%20With&message=Snowfall&colorA=303446&colorB=8aadf4">
+  </a>
+  <p></p>
+  <img src="./images/screenshots/terminal.png">
+  <p> Screenshot updated: not yet :p </p>
+  <h4>
+    Feel free to gather inspiration from it (and from the repos I used as inspiration myself, see end of this readme) for your own config !
+  </h4>
+</div>
 
 ## TODO
 
