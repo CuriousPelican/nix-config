@@ -26,6 +26,16 @@
   </h4>
 </div>
 
+## 🚀 Features
+
+## 💿 Usage & Installation
+
+## 🏠 Fleet
+
+## 📱 Apps
+
+## 🖼️ Screenshots
+
 ## TODO
 
 #### Short-term
@@ -64,8 +74,12 @@
 - pass manager: syncthing ID, user ssh & age keys
 - add to .sops.yaml host key
 
-### Inspired By
+### 👥 Credits & Inspiration
 
-- Haseeb Majid's snowfall dotfiles: https://gitlab.com/hmajid2301/dotfiles
-- Khaneliman's snowfall dotfiles: https://github.com/khaneliman/khanelinix/
-- IogaMaster's snowfall dotfiles: https://github.com/IogaMaster/dotfiles
+#### Where I got the inspiration for my nix journey (thank you !)
+
+- [Haseeb Majid](https://gitlab.com/hmajid2301/dotfiles) - A really nice & organized snowfall config
+- [Khaneliman](https://github.com/khaneliman/khanelinix) - Huge snowfall config, many options
+- [IogaMaster](https://github.com/IogaMaster/dotfiles) - Simpler snowfall config, no home-manager, got me into snowfall-lib !
+- [notohh](https://github.com/notohh/snowflake) - README
+- [HirschBerge](https://github.com/HirschBerge/Public-dots) - Cool not-snowfall config
