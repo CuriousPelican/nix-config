@@ -28,17 +28,11 @@ in
         formulahendry.auto-rename-tag
         foxundermoon.shell-format
         mkhl.direnv
-        ms-python.debugpy
         ms-python.python
-        ms-python.vscode-pylance
+        # also installed: ms-python.debugpy, ms-python.vscode-pylance
         ms-toolsai.jupyter
-        
-        # See if installed
-        #ms-toolsai.vscode-jupyter-cell-tags
-        #ms-toolsai.vscode-jupyter-slideshow
-        #ms-toolsai.jupyter-renderers
-        #ms-toolsai.jupyter-keymap
-        
+        # also installed: , ms-toolsai.vscode-jupyter-cell-tags, ms-toolsai.vscode-jupyter-slideshow
+        # ms-toolsai.jupyter-renderers, ms-toolsai.jupyter-keymap
         ms-vscode.cpptools
         ms-vsliveshare.vsliveshare
         redhat.vscode-yaml
