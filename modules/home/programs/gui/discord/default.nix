@@ -15,5 +15,11 @@ in {
   config = mkIf cfg.enable {
     # TODO: add theme & config file with home.file or xdg.configFile
     home.packages = with pkgs; [ vesktop ];
+
+    xdg.configFile."vesktop/settings.json" = {
+      # See there file replacment issues: https://github.com/nix-community/home-manager/issues/4199
+      # force = true;
+      source = ./vencord_settings.json;
+    }
   };
 }

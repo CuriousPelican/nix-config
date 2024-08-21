@@ -41,7 +41,6 @@
 <summary>Short-term</summary><br>
 
 - Build fails with Rust 1.8.0 (E0282), wait for fix (git delta, easyeffects)
-- vencord
 
 </details>
 
@@ -93,9 +92,9 @@
 
 ## 🏠 Fleet
 
-| Hostname | Board                       | CPU                | RAM  | Primary GPU     | Role | OS  | State |
+| Hostname |            Board            |        CPU         | RAM  |   Primary GPU   | Role | OS  | State |
 | :------: | :-------------------------: | :----------------: | :--: | :-------------: | :--: | :-: | :---: |
-| `nova`   | Lenovo IdeaPad Pro 5 14AHP9 | AMD Ryzen 7 8845HS | 32GB | AMD Radeon 780M | 💻️   | ❄️  | ✅    |
+|  `nova`  | Lenovo IdeaPad Pro 5 14AHP9 | AMD Ryzen 7 8845HS | 32GB | AMD Radeon 780M | 💻️  | ❄️  |  ✅   |
 
 **Legend**
 
@@ -103,20 +102,19 @@
 - 💻️ : Laptop
 - ☁️ : Server
 
-
 ## 📱 Apps
 
-| Type           | Program      |
-| :------------- | :----------: |
-| OS             | [NixOS](https://nixos.com/) |
-| Fonts          | [JetBrainsMono](https://www.jetbrains.com/lp/mono/) as [Nerd Font](https://www.nerdfonts.com/font-downloads) |
-| Colorscheme    | [Catppuccin Mocha](https://github.com/catppuccin) |
-| Shell          | [Fish](https://fishshell.com/) |
-| Terminal       | [Kitty](https://sw.kovidgoyal.net/kitty/) |
-| Prompt         | [Starship](https://starship.rs/) |
-| Editor         | [VSCodium](https://vscodium.com/) |
-| Browser        | [Firefox](https://www.mozilla.org/en-US/firefox/) with [Betterfox](https://github.com/yokoffing/BetterFox) |
-| Discord        | [Vesktop](https://github.com/Vencord/Vesktop) |
+| Type        |                                                   Program                                                    |
+| :---------- | :----------------------------------------------------------------------------------------------------------: |
+| OS          |                                         [NixOS](https://nixos.com/)                                          |
+| Fonts       | [JetBrainsMono](https://www.jetbrains.com/lp/mono/) as [Nerd Font](https://www.nerdfonts.com/font-downloads) |
+| Colorscheme |                              [Catppuccin Mocha](https://github.com/catppuccin)                               |
+| Shell       |                                        [Fish](https://fishshell.com/)                                        |
+| Terminal    |                                  [Kitty](https://sw.kovidgoyal.net/kitty/)                                   |
+| Prompt      |                                       [Starship](https://starship.rs/)                                       |
+| Editor      |                                      [VSCodium](https://vscodium.com/)                                       |
+| Browser     |  [Firefox](https://www.mozilla.org/en-US/firefox/) with [Betterfox](https://github.com/yokoffing/BetterFox)  |
+| Discord     |                                [Vesktop](https://github.com/Vencord/Vesktop)                                 |
 
 <details>
 <summary>NixOS-side Software</summary><br>
