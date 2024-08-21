@@ -74,7 +74,7 @@
 - pass manager: syncthing ID, user ssh & age keys
 - add to .sops.yaml host key
 
-### 👥 Credits & Inspiration
+## 👥 Credits & Inspiration
 
 #### Where I got the inspiration for my nix journey (thank you !)
 
