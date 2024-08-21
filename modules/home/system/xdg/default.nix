@@ -150,6 +150,8 @@ in {
         defaultApplications = associations;
         associations.added = associations;
       };
+      # Trying to get rid of overwriting error
+      # configFile."mimeapps.list".force = true;
 
       userDirs = {
         # enable this kind of env: XDG_DESKTOP_DIR = xdg.userDirs.desktop;
