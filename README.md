@@ -37,7 +37,7 @@
 ## ✅ TODO
 
 <details>
-  <summary>Short-term</summary>
+<summary>Short-term</summary><br>
 
 - Build fails with Rust 1.8.0 (E0282), wait for fix (git delta, easyeffects)
 - devenv / direnv
@@ -45,7 +45,7 @@
 </details>
 
 <details>
-  <summary>Long-term</summary>
+<summary>Long-term</summary><br>
 
 - disko
 - virtualization
@@ -53,19 +53,19 @@
 - hyprland
 - thunar
 - topology & snowflake docs
-- improve this readme
+- swww stylix
 
 </details>
 
 ## 💿 Usage & Installation
 
 <details>
-  <summary>Install</summary>
+<summary>Install</summary><br>
 
 </details>
 
 <details>
-  <summary>Post Install</summary>
+<summary>Post Install</summary><br>
 
 - `tailscale login --login-server=https://...`
 - `tailscale up` & 100.100.100.100
@@ -81,8 +81,20 @@
 
 ## 📱 Apps
 
+| Type           | Program      |
+| :------------- | :----------: |
+| OS             | [NixOS](https://nixos.com/) |
+| Fonts          | [JetBrainsMono](https://www.jetbrains.com/lp/mono/) as [Nerd Font](https://www.nerdfonts.com/font-downloads) |
+| Colorscheme    | [Catppuccin Mocha](https://github.com/catppuccin) |
+| Shell          | [Fish](https://fishshell.com/) |
+| Terminal       | [Kitty](https://sw.kovidgoyal.net/kitty/) |
+| Prompt         | [Starship](https://starship.rs/) |
+| Editor         | [VSCodium](https://vscodium.com/) |
+| Browser        | [Firefox](https://www.mozilla.org/en-US/firefox/) with [Betterfox](https://github.com/yokoffing/BetterFox) |
+| Discord        | [Vesktop](https://github.com/Vencord/Vesktop) |
+
 <details>
-  <summary>NixOS-side Software</summary>
+<summary>NixOS-side Software</summary><br>
 
 - Gaming-related (steam, xpadneo, xone)
 - Syncthing
@@ -94,8 +106,6 @@
 </details>
 
 ## 🖼️ Screenshots
-
-## Topology
 
 ## 👥 Credits & Inspiration
 
