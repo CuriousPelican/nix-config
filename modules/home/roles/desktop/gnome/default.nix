@@ -7,6 +7,11 @@
 with lib;
 with lib.custom; let
   cfg = config.roles.desktop.gnome;
+
+  associations = {
+    "x-scheme-handler/sms" = [ "org.gnome.Shell.Extensions.GSConnect.desktop" ];
+    "x-scheme-handler/tel" = [ "org.gnome.Shell.Extensions.GSConnect.desktop" ];
+  };
 in {
   options.roles.desktop.gnome = {
     enable = mkEnableOption "enable gnome DE";
@@ -14,6 +19,11 @@ in {
 
   config = mkIf cfg.enable {
     services.custom.kdeconnect.enable = lib.mkForce false;
+
+    xdg.mimeApps = {
+      defaultApplications = associations;
+      associations.added = associations;
+    };
 
     home.packages = with pkgs; [
       gnome-tweaks

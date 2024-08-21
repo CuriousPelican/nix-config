@@ -7,6 +7,11 @@
 with lib;
 with lib.custom; let
   cfg = config.services.custom.kdeconnect;
+
+  associations = { # Probably that name, need to check
+    "x-scheme-handler/sms" = [ "org.kde.kdeconnect_indicator.desktop" ];
+    "x-scheme-handler/tel" = [ "org.kde.kdeconnect_indicator.desktop" ];
+  };
 in {
   options.services.custom.kdeconnect = with types; {
     enable = mkBoolOpt false "Whether or not to manage kdeconnect";
@@ -30,6 +35,11 @@ in {
         name = "KDE Connect";
         settings.NoDisplay = "true";
       };
+    };
+
+    xdg.mimeApps = {
+      defaultApplications = associations;
+      associations.added = associations;
     };
 
     services.kdeconnect = {
