@@ -36,6 +36,7 @@ in {
       gnomeExtensions.caffeine
       gnomeExtensions.clipboard-indicator
       gnomeExtensions.hide-universal-access # hide accessibility icon from bar (due to font scaling)
+      gnomeExtensions.grand-theft-focus # remove "window is ready"
 
       # installed with gnome-shell-extensions
       # gnomeExtensions.launch-new-instance
@@ -50,7 +51,8 @@ in {
       "org/gnome/desktop/interface".enable-hot-corners = false;
 
       # focus window when clicking on a file, link, ...
-      "org/gnome/desktop/wm/preferences".auto-raise= true;
+      # not working, using grand-theft-focus
+      # "org/gnome/desktop/wm/preferences".auto-raise= true;
 
       # scaling
       "org/gnome/mutter".experimental-features = [ "scale-monitor-framebuffer" ];
@@ -67,6 +69,7 @@ in {
           "caffeine@patapon.info"
           "clipboard-indicator@tudmotu.com"
           "hide-universal-access@akiirui.github.io"
+          "grand-theft-focus@zalckos.github.com"
           "user-theme@gnome-shell-extensions.gcampax.github.com" # default with stylix
         ];
       };

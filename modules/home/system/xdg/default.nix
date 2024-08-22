@@ -150,7 +150,8 @@ in {
         defaultApplications = associations;
         associations.added = associations;
       };
-      # Trying to get rid of overwriting error
+      # Trying to get rid of overwriting error, see there:
+      # https://discourse.nixos.org/t/home-manager-and-the-mimeapps-list-file-on-plasma-kde-desktops/37694
       # configFile."mimeapps.list".force = true;
 
       userDirs = {
