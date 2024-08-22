@@ -18,25 +18,23 @@ in {
     fonts = {
       enableDefaultPackages = true; # set of default fonts, see https://github.com/NixOS/nixpkgs/blob/master/nixos/modules/config/fonts/packages.nix
       fontDir.enable = true; # see docs
-      packages = with pkgs;
-        [
-          # Google No Tofu
-          noto-fonts
-          # Emojis
-          noto-fonts-color-emoji
-	  # Nerd Fonts
-	  (nerdfonts.override {
-	    fonts = [
-	      "JetBrainsMono"
-	      #"FiraCode"
-	      #"Monaspace"
-	      "NerdFontsSymbolsOnly"
-	    ];
-	  })
-	  # Microsoft corefonts (libreoffice, ...)
-	  corefonts
-        ]
-        ++ cfg.fontslist;
+      packages = with pkgs; [
+        # Google No Tofu
+        noto-fonts
+        # Emojis
+        noto-fonts-color-emoji
+	      # Nerd Fonts
+	      (nerdfonts.override { fonts = [
+	        "JetBrainsMono"
+	        #"FiraCode"
+	        #"Monaspace"
+	        "NerdFontsSymbolsOnly"
+	      ];})
+	      # Microsoft corefonts (libreoffice, ...)
+	      corefonts
+        vistafonts
+      ]
+      ++ cfg.fontslist;
 
       fontconfig = {
         defaultFonts =
