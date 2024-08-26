@@ -16,7 +16,11 @@ in {
 
   config = mkIf cfg.enable {
     home.packages = with pkgs; [
-      libreoffice
+      libreoffice-fresh
+      hunspell
+      hunspellDicts.en_US
+      #hunspellDicts.fr-any
+      hunspellDicts.fr-moderne
     ];
   };
 }
