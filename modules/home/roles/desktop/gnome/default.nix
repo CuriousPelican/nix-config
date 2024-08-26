@@ -20,12 +20,6 @@ in {
   config = mkIf cfg.enable {
     services.custom.kdeconnect.enable = lib.mkForce false;
 
-    # test for gsconnect
-    networking.firewall = {
-      allowedTCPPortRanges = [ { from = 1714; to = 1764;} ];
-      allowedUDPPortRanges = [ { from = 1714; to = 1764;} ];
-    };
-
     xdg.mimeApps = {
       defaultApplications = associations;
       associations.added = associations;
