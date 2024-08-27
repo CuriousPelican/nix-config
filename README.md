@@ -41,15 +41,12 @@
 <summary>Short-term</summary><br>
 
 - Build fails with Rust 1.8.0 (E0282), wait for fix (git delta, easyeffects)
-- Next overwriting mimeapps error: try the fix in xdg config
-- Try gaming
 
 </details>
 
 <details>
 <summary>Long-term</summary><br>
 
-- libreoffice config
 - thunar
 - disko
 - install & nixos-anywhere
@@ -57,6 +54,7 @@
 - swww stylix
 - hyprland
 - topology & snowflake docs
+- scaling still not great
 
 </details>
 

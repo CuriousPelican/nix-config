@@ -34,10 +34,20 @@ in {
       gamescope.enable = true;
       steam = {
         enable = true;
+        package = pkgs.steam.override {
+          extraPkgs = p:
+            with p; [
+              mangohud
+              gamescope
+            ];
+        };
         gamescopeSession.enable = true;
         dedicatedServer.openFirewall = true;
         remotePlay.openFirewall = true;
         localNetworkGameTransfers.openFirewall = true;
+        extraCompatPackages = with pkgs; [
+          proton-ge-bin
+        ];
       };
     };
   };
