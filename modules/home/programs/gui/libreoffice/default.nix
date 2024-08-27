@@ -1,4 +1,3 @@
-# TODO: configure libreoffice with gui and use xdg.configfile for declarative
 # https://wiki.documentfoundation.org/UserProfile
 {
   config,
@@ -22,5 +21,9 @@ in {
       #hunspellDicts.fr-any
       hunspellDicts.fr-moderne
     ];
+
+    xdg.configFile."libreoffice/4/user/registrymodifications.xcu" = {
+      # force = true;
+      source = ./libreoffice_registrymodifications.xcu;
   };
 }
