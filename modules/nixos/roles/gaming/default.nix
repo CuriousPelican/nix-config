@@ -37,7 +37,7 @@ in {
         package = pkgs.steam.override {
           extraPkgs = p:
             with p; [
-              mangohud
+              mangohud # use on steam: mangohud %command%
               gamescope
             ];
         };
