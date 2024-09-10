@@ -21,6 +21,8 @@ in {
       packages = with pkgs; [
         # Google No Tofu
         noto-fonts
+        # JP, CH, KR
+        noto-fonts-cjk-sans
         # Emojis
         noto-fonts-color-emoji
 	      # Nerd Fonts

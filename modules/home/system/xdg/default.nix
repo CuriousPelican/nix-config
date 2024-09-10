@@ -89,6 +89,7 @@ with lib.custom; let
     "image/bmp" = image;
     "image/gif" = image;
     "image/heic" = image;
+    "image/jpeg" = image;
     "image/jxl" = image;
     "image/png" = image;
     "image/svg+xml-compressed" = image;

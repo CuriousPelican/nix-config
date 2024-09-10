@@ -23,7 +23,7 @@ in {
     ];
 
     xdg.configFile."libreoffice/4/user/registrymodifications.xcu" = {
-      # force = true;
+      force = true;
       source = ./libreoffice_registrymodifications.xcu;
     };
   };
