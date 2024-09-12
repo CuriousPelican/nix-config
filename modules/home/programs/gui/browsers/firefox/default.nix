@@ -78,10 +78,11 @@ in {
         name = "Betterfox";
         inherit (cfg) extensions search;
         extraConfig = builtins.readFile ./betterfox_user.js;
-        settings = {
-          "browser.bookmarks.file" = "${secretspath}/bookmarks.html";
-          "browser.places.importBookmarksHTML" = true;
-        };
+        # Not used, firefox account instead
+        # settings = {
+        #   "browser.bookmarks.file" = "${secretspath}/bookmarks.html";
+        #   "browser.places.importBookmarksHTML" = true;
+        # };
       };
     };
   };
