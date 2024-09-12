@@ -32,7 +32,7 @@ in {
 
     policies = mkOpt attrs {
       DisableFirefoxStudies = true;
-      DisableFirefoxAccounts = true;
+      DisableFirefoxAccounts = false;
       DisablePocket = true;
       DisableTelemetry = true;
       FirefoxHome = {

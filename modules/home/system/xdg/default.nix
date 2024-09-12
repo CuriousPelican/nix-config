@@ -24,6 +24,7 @@ with lib.custom; let
   word = [ "libreoffice-writer.desktop" ];
 
   # XDG MIME types
+  # nice list: https://stackoverflow.com/questions/4212861/what-is-a-correct-mime-type-for-docx-pptx-etc#4212908
   associations = {
     "application/json" = editor;
     "application/pdf" = browser;
@@ -90,6 +91,7 @@ with lib.custom; let
     "image/gif" = image;
     "image/heic" = image;
     "image/jpeg" = image;
+    "image/jpg" = image;
     "image/jxl" = image;
     "image/png" = image;
     "image/svg+xml-compressed" = image;
