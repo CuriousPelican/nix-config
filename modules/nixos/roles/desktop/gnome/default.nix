@@ -34,9 +34,9 @@ in {
       geary # email reader
       gnome-calendar
       gnome-user-docs # help
-      gnome.gnome-contacts
+      gnome-contacts
       # already as home packages
-      gnome.gnome-characters
+      gnome-characters
       baobab
       gnome-text-editor
       loupe

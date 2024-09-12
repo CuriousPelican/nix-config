@@ -26,7 +26,7 @@ in {
     
     environment.systemPackages = with pkgs; [
       # flatpak
-      gnome.gnome-software
+      gnome-software
     ];
   };
 }
