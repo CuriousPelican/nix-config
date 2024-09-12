@@ -272,8 +272,9 @@ user_pref("cookiebanners.service.mode.privateBrowsing", 2);
  ****************************************************************************/
 // Enter your personal prefs below this line:
 
-// PREF: restore Accessibility Service
+// PREF: restore Accessibility Service & firefox accounts
 user_pref("accessibility.force_disabled", 0);
+user_pref("identity.fxaccounts.enabled", true);
 
 // PREF: show weather on New Tab page
 user_pref("browser.newtabpage.activity-stream.showWeather", true);
