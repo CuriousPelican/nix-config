@@ -15,7 +15,7 @@ in {
 
   config = mkIf cfg.enable {
     home.packages = with pkgs; [
-      libreoffice-qt6-fresh
+      libreoffice-fresh
       hunspell
       hunspellDicts.en_US
       #hunspellDicts.fr-any

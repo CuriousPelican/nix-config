@@ -11,17 +11,17 @@ with lib.custom; let
   # remember to check $XDG_CONFIG_HOME/mimeapps.list to potentially update this file
   browser = [ "firefox.desktop" ];
   editor = [ "codium.desktop" ];
-  excel = [ "libreoffice-calc.desktop" ];
+  excel = [ "onlyoffice-desktopeditors.desktop" "libreoffice-calc.desktop" ];
   fileManager = [ "org.gnome.Nautilus.desktop" ];
   image = [ "org.gnome.Loupe.desktop" ];
   mail = [ "thunderbird.desktop" ];
-  powerpoint = [ "libreoffice-impress.desktop" ];
+  powerpoint = [ "onlyoffice-desktopeditors.desktop" "libreoffice-impress.desktop" ];
   terminal = [
     "kitty.desktop"
 #    "alacritty.desktop"
   ];
   video = [ "vlc.desktop" ];
-  word = [ "libreoffice-writer.desktop" ];
+  word = [ "onlyoffice-desktopeditors.desktop" "libreoffice-writer.desktop" ];
 
   # XDG MIME types
   # nice list: https://stackoverflow.com/questions/4212861/what-is-a-correct-mime-type-for-docx-pptx-etc#4212908

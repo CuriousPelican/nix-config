@@ -31,6 +31,8 @@ in {
     };
 
     services = {
+      # see nix-locate, ask LLM for help with regex, they're good at it
+      # sudo updatedb
       locate.enable = true;
     };
 
