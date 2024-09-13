@@ -9,6 +9,7 @@ with lib.custom; let
 
   # Where are stored .desktop & mimeapps lists https://wiki.archlinux.org/title/XDG_MIME_Applications#mimeapps.list
   # remember to check $XDG_CONFIG_HOME/mimeapps.list to potentially update this file
+  # pro tip: gnome use default will edit the file with correct .desktop & use nix-index (nix-locate command)
   browser = [ "firefox.desktop" ];
   editor = [ "codium.desktop" ];
   excel = [ "onlyoffice-desktopeditors.desktop" "libreoffice-calc.desktop" ];
