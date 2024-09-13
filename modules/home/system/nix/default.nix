@@ -21,6 +21,10 @@ in {
       home-manager.enable = true;
     };
 
+    xdg.configFile."nixpkgs/config.nix" = {
+      source = ./nixpkgs-config.nix;
+    };
+
     # Already set in nh nixos module (+ nothing to do there)
     # home.sessionVariables.FLAKE = "/home/${config.custom.user.name}/dotfiles";
 
