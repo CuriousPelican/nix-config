@@ -84,6 +84,7 @@ with lib.custom; let
     "application/x-smil" = video;
     "application/xhtml+xml" = browser;
     "application/xml" = editor;
+    "application/zip" = [ "org.gnome.FileRoller.desktop" ];
     "audio/*" = video;
     "image/*" = image;
     "image/avif" = image;

@@ -34,6 +34,8 @@ in {
 
     system.autoUpgrade.channel = "https://nixos.org/channels/nixos-unstable/";
 
+    # for nix shell
+    environment.sessionVariables.NIXPKGS_ALLOW_UNFREE = 1;
 
     # enables backing up existing files instead of erroring if conflicts exist
     home-manager.backupFileExtension = "backup";

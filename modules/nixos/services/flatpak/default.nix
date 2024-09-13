@@ -15,7 +15,7 @@ in {
 
   config = mkIf cfg.enable {
     services.flatpak.enable = true;
-    
+
     systemd.services.configure-flathub-repo = {
       wantedBy = [ "multi-user.target" ];
       path = [ pkgs.flatpak ];
@@ -23,7 +23,7 @@ in {
         flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
       '';
     };
-    
+
     environment.systemPackages = with pkgs; [
       # flatpak
       gnome-software

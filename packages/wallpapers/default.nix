@@ -8,7 +8,7 @@
   ...
 }: let
   images = builtins.attrNames (builtins.readDir ./wallpapers); # list of filenames in directory (here images filenames)
-  
+
   # make a derivation (pkg) associated with image (src)
   mkWallpaper = name: src: let
     fileName = builtins.baseNameOf src; # get the filename (stripes the path)
@@ -22,9 +22,9 @@
     };
   in
     pkg;
-  
+
   names = builtins.map (lib.snowfall.path.get-file-name-without-extension) images; # list of images paths, remove extention of filenames
-  
+
   wallpapers =
     # https://nix.dev/manual/nix/2.18/language/builtins & noogle
     # makes a set {"name" = derivation associated with it}
@@ -35,7 +35,7 @@
       acc // {"${name}" = mkWallpaper name (./wallpapers + "/${image}");})
     {} # first element of the foldl
     images; # list for the foldl
-  
+
   installTarget = "$out/share/wallpapers";
   installWallpapers =
     builtins.mapAttrs # make a set {"name" = target path}
@@ -53,6 +53,6 @@ in
       mkdir -p ${installTarget}
       find * -type f -mindepth 0 -maxdepth 0 -exec cp ./{} ${installTarget}/{} ';'
     '';
-    
+
     passthru = {inherit names;} // wallpapers;
   }
