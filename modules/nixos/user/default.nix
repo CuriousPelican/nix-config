@@ -42,7 +42,6 @@ in {
         "video"
         "networkmanager"
         "dialout"
-        "kvm"
       ]
       ++ cfg.extraGroups;
       # for pulseaudio "audio" group
