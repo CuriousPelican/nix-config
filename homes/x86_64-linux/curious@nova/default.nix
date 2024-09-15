@@ -6,10 +6,11 @@
 
   roles = {
     editing.enable = true;
+    engineering.enable = true;
     entertainment.enable = true;
     gaming.enable = true;
     social.enable = true;
-    
+
     desktop = {
       enable = true;
       gnome.enable = true;

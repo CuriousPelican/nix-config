@@ -19,6 +19,10 @@
     };
   };
 
+  services.custom = {
+    virtualisation.virtualbox.enable = true;
+  };
+
   networking.hostName = "nova";
 
   boot = {
