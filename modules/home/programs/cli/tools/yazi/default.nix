@@ -19,6 +19,9 @@ in {
       imagemagick
       ffmpegthumbnailer
       poppler
+      #7zz
+      wl-clipboard
+      exiftool
     ];
   };
 

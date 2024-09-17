@@ -23,6 +23,7 @@ in {
         comma.enable = true;
         eza.enable = true;
         fastfetch.enable = true;
+        fd.enable = true;
         fzf.enable = true;
         git.enable = true;
         starship.enable = true;
