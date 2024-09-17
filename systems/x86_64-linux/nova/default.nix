@@ -16,6 +16,7 @@
     desktop = {
       enable = true;
       gnome.enable = true;
+      addons.thunar.enable = true;
     };
   };
 

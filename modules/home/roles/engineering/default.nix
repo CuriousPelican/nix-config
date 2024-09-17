@@ -17,5 +17,6 @@ in {
     home.packages = with pkgs; [
       quartus-prime-lite
       #ciscoPacketTracer8 # hope not having to use that, annoying as F, need to dl & prefetch
+    ];
   };
 }

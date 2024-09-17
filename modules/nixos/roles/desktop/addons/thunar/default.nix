@@ -15,7 +15,7 @@ in {
   config = mkIf cfg.enable {
     programs.thunar = {
       enable = true;
-      plugins = with pkgs; [
+      plugins = with pkgs.xfce; [
         thunar-archive-plugin
         thunar-volman
       ];
@@ -24,7 +24,6 @@ in {
     programs.xfconf.enable = mkForce true; # needed if xfce not installed
     services.gvfs.enable = mkForce true; # also in gnome, Mount, trash, and other functionalities
     services.tumbler.enable = true; # Thumbnail support for images
-    };
   };
 }
 
