@@ -32,9 +32,9 @@ in {
       flatpak.enable = true;
       samba.enable = true;
       syncthing.enable = true;
-
       tailscale.enable = true;
       tailscale.role = "client";
+      wireshark.enable = true;
     };
 
     system = {

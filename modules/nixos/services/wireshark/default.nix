@@ -11,7 +11,7 @@ with lib.custom; let
   cfg = config.services.custom.wireshark;
 in {
   options.services.custom.wireshark = {
-    enable = mkEnableOption "Whether or not to enable wireshark.";
+    enable = mkEnableOption "Whether or not to enable wireshark-cli & config adequate groups.";
   };
 
   config = mkIf cfg.enable {

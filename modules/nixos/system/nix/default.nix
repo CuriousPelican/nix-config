@@ -11,7 +11,7 @@ with lib.custom; let
 in {
   options.system.nix = with types; {
     enable = mkEnableOption "Whether or not to manage nix configuration.";
-    gcEnable = mkEnableOption "Whether to enable gc (also managed by nh).";
+    gcEnable = mkBoolOpt false "Whether to enable gc (also managed by nh).";
     gcTime = mkOpt str "60d" "Time for the --delete-older-than argument of the gc.";
   };
 

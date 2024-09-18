@@ -21,7 +21,6 @@
 
   services.custom = {
     virtualisation.virtualbox.enable = true;
-    wireshark.enable = true;
   };
 
   networking.hostName = "nova";
