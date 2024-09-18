@@ -12,12 +12,11 @@ in {
     enable = mkEnableOption "Enable networking configuration";
   };
 
-  config = mkIf cfg.enable { 
+  config = mkIf cfg.enable {
     home.packages = with pkgs; [
       termshark
       traceroute
       trayscale
-      wireshark
     ];
   };
 }

@@ -17,7 +17,7 @@ in {
     #  enable = true;
     #  defaultEditor = false;
     #};
-    
+
     home.packages = with pkgs; [
       vim
     ];

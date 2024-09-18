@@ -23,6 +23,10 @@ in {
       wl-clipboard
       exiftool
     ];
+
+    home.shellAliases = {
+      y = mkForce "${getExe config.programs.yazi.package}";
+    };
   };
 
 }

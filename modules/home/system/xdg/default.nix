@@ -46,6 +46,7 @@ with lib.custom; let
     "application/vnd.oasis.opendocument.text-template" = word;
     "application/vnd.oasis.opendocument.text-web" = word;
     "application/vnd.openxmlformats-officedocument.presentationml.presentation" = powerpoint;
+    "application/vnd.openxmlformats-officedocument.presentationml.slideshow" = powerpoint;
     "application/vnd.openxmlformats-officedocument.presentationml.template" = powerpoint;
     "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" = excel;
     "application/vnd.openxmlformats-officedocument.spreadsheetml.template" = excel;
@@ -85,6 +86,7 @@ with lib.custom; let
     "application/x-smil" = video;
     "application/xhtml+xml" = browser;
     "application/xml" = editor;
+    "application/x-zerosize" = editor;
     "application/zip" = [ "org.gnome.FileRoller.desktop" ];
     "audio/*" = video;
     "image/*" = image;
