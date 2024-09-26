@@ -15,7 +15,7 @@ in {
   config = mkIf cfg.enable {
     programs.vim = {
       enable = true;
-      defaultEditor = false;
+      defaultEditor = true;
     };
 
     # home.packages = with pkgs; [
