@@ -9,6 +9,10 @@
   ];
 
   hardware.battery.enable = true;
+  hardware.gpu = {
+    enable = true;
+    amd_opencl = true;
+  };
 
   roles = {
     gaming.enable = true;

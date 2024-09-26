@@ -15,7 +15,7 @@ in {
   config = mkIf cfg.enable {
     home.packages = with pkgs; [
       gimp
-      davinci-resolve
+      davinci-resolve # enable amd_opencl in nixos hardware.gpu.amd_opencl
     ];
   };
 }
