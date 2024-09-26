@@ -13,13 +13,13 @@ in {
   };
 
   config = mkIf cfg.enable {
-    #programs.vim = {
-    #  enable = true;
-    #  defaultEditor = false;
-    #};
+    programs.vim = {
+      enable = true;
+      defaultEditor = false;
+    };
 
-    home.packages = with pkgs; [
-      vim
-    ];
+    # home.packages = with pkgs; [
+    #   vim
+    # ];
   };
 }

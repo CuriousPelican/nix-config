@@ -80,7 +80,7 @@ in
         "editor.formatOnSave" = true;
         "editor.formatOnType" = false;
         "editor.insertSpaces" = true;
-        "editor.tabSize" = 2;
+        "editor.tabSize" = 4;
 
         # Disable welcom page
         "workbench.startupEditor" = "None";
