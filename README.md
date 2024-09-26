@@ -47,10 +47,9 @@
 <details>
 <summary>Long-term</summary><br>
 
-- thunar
+- nixai
 - disko
 - install & nixos-anywhere
-- virtualization
 - swww stylix
 - hyprland
 - topology & snowflake docs
