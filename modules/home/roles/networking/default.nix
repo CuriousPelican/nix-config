@@ -17,6 +17,7 @@ in {
       traceroute
       trayscale
       wireshark
+      nmap
     ];
   };
 }

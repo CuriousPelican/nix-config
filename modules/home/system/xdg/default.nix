@@ -117,6 +117,7 @@ with lib.custom; let
     "message/rfc822" = mail;
     "text/*" = editor;
     "text/calendar" = mail;
+    "text/x-c++src" = editor;
     "text/html" = browser;
     "text/plain" = editor;
     "video/*" = video;
