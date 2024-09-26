@@ -16,6 +16,7 @@ in {
     home.packages = with pkgs; [
       gimp
       davinci-resolve # enable amd_opencl in nixos hardware.gpu.amd_opencl
+      youtube-tui
     ];
   };
 }
