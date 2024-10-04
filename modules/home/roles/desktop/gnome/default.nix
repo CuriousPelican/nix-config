@@ -56,8 +56,6 @@ in {
 
       # scaling
       "org/gnome/mutter".experimental-features = [ "scale-monitor-framebuffer" ];
-      "org/gnome/desktop/interface".scaling-factor = 1.5;
-      "org/gnome/desktop/interface".text-scaling-factor = 1.15;
 
       "org/gnome/shell" = {
         disable-user-extensions = false;
