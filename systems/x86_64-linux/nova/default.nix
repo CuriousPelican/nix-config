@@ -11,7 +11,7 @@
   hardware.battery.enable = true;
   hardware.gpu = {
     enable = true;
-    amd_opencl = true;
+    amd_opencl = true; # needed for davinci
   };
 
   roles = {
@@ -21,6 +21,10 @@
       enable = true;
       gnome.enable = true;
     };
+  };
+  dconf.settings = {
+    "org/gnome/desktop/interface".scaling-factor = 1.5;
+    "org/gnome/desktop/interface".text-scaling-factor = 1.15;
   };
 
   services.custom = {
