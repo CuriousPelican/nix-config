@@ -16,8 +16,11 @@ in {
 
     home.packages = with pkgs; [
       quartus-prime-lite
-      # ciscoPacketTracer8 # hope not having to use that, annoying as F, need to dl & prefetch
-      # easier to use bottles ...
+      #ciscoPacketTracer8 # annoying as F, better in a nix shell need to:
+          # dl, rename
+          # prefetch with nix-prefetch-url --type sha256 file:///path/to/CiscoPacketTracer822_amd64_signed.deb
+          # NIXPKGS_ALLOW_UNFREE=1 nix shell nixpkgs#ciscoPacketTracer8 --impure
+          # run packettracer8
     ];
   };
 }
