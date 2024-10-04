@@ -11,7 +11,7 @@ with lib.custom; let
 in {
   options.hardware.gpu = with types; {
     enable = mkEnableOption "Enable & manage GPU support.";
-    amd_opencl = mkEnableOption "Enable or disable noisetorch.";
+    amd_opencl = mkEnableOption "Enable or disable amd_opencl.";
   };
 
   config = mkIf cfg.enable {
