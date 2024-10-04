@@ -7,6 +7,7 @@
 with lib;
 with lib.custom; let
   cfg = config.roles.desktop.gnome;
+  secretspath = builtins.toString inputs.mysecrets;
 
   associations = {
     "x-scheme-handler/sms" = [ "org.gnome.Shell.Extensions.GSConnect.desktop" ];
@@ -75,6 +76,10 @@ in {
       "org/gnome/shell/extensions/appindicator" = {
         legacy-tray-enabled = true;
       };
+    };
+
+    xdg.configFile."gtk-3.0/bookmarks" = {
+      source = "${secretspath}/nautilus-bookmarks";
     };
   };
 }

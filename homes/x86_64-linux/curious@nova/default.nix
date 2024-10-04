@@ -18,8 +18,8 @@
   };
 
   dconf.settings = {
-    "org/gnome/desktop/interface".scaling-factor = 1.5;
-    "org/gnome/desktop/interface".text-scaling-factor = 1.15;
+    "org/gnome/desktop/interface".scaling-factor = 1.25;
+    "org/gnome/desktop/interface".text-scaling-factor = 1.25;
   };
 
   user = {

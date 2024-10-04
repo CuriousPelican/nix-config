@@ -33,12 +33,6 @@ in {
         nautilus
       ];
     };
-
-    snowfallorg.users.${config.user.name}.home.config.dconf.settings = {
-      "com/github/stunkymonkey/nautilus-open-any-terminal" = {
-        terminal = "kitty";
-      };
-    };
   };
 }
 
