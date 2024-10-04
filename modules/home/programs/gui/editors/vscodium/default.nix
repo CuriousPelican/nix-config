@@ -31,7 +31,7 @@ in
         ms-python.debugpy
         ms-python.pylint
         ms-python.python
-        ms-python.vscode-pylance
+        # ms-python.vscode-pylance # breaking python autocomplete for wathever reason
         ms-toolsai.jupyter
         ms-toolsai.jupyter-keymap
         ms-toolsai.jupyter-renderers

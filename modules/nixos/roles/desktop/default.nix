@@ -23,7 +23,7 @@ in {
       audio.noisetorch = true;
 
       bluetoothctl.enable = true;
-      bluetoothctl.blueman = true;
+      # bluetoothctl.blueman = true; # nothing to do there
 
       printing.enable = true;
     };
