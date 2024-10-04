@@ -2,6 +2,7 @@
   config,
   pkgs,
   lib,
+  inputs,
   ...
 }:
 with lib;
@@ -79,7 +80,7 @@ in {
     };
 
     xdg.configFile."gtk-3.0/bookmarks" = {
-      source = "${secretspath}/nautilus-bookmarks";
+      source = secretspath + "/nautilus-bookmarks"; # path object, not str
     };
   };
 }
