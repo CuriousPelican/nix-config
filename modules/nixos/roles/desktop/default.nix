@@ -25,6 +25,7 @@ in {
       bluetoothctl.enable = true;
       # bluetoothctl.blueman = true; # nothing to do there
 
+      electronics.enable = true;
       printing.enable = true;
     };
 
