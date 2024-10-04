@@ -27,12 +27,9 @@
               content = {
                 type = "luks";
                 name = "cryptroot";
-                # disable settings.keyFile if you want to use interactive password entry
-                #passwordFile = "/tmp/secret.key"; # Interactive
-                settings = {
-                  allowDiscards = true;
-                  keyFile = "/tmp/secret.key";
-                };
+                # interactive password entry (used only once to encrypt 1st time) - need to test
+                passwordFile = "/tmp/secret.key"; # Interactive
+                settings.allowDiscards = true;
                 content = {
                   type = "btrfs";
                   extraArgs = ["-L" "nixos" "-f"]; # label nixos & force
