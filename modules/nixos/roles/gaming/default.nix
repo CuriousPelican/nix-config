@@ -45,11 +45,15 @@ in {
         dedicatedServer.openFirewall = true;
         remotePlay.openFirewall = true;
         localNetworkGameTransfers.openFirewall = true;
-        extraCompatPackages = with pkgs; [
-          proton-ge-bin
-        ];
+        # extraCompatPackages = with pkgs; [
+        #   proton-ge-bin
+        # ];
       };
     };
+
+    environment.systemPackages = with pkgs; [
+		  steamtinkerlaunch
+		];
   };
 }
 

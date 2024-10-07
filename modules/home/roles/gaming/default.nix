@@ -31,7 +31,7 @@ in {
       protonplus
 
       prismlauncher
-      lutris
+      #lutris
       heroic
       bottles
     ];
