@@ -18,7 +18,9 @@ in {
       gnome-disk-utility
       gnome-firmware
       gparted
+      ncdu
       rpi-imager
+      wipe
     ];
   };
 }
