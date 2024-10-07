@@ -74,6 +74,9 @@ in
         "git.autofetch" = true;
         "git.confirmSync" = false;
 
+        # Extensions
+        "markdown.extension.preview.autoShowPreviewToSide" = true;
+
         # Editor
         "editor.bracketPairColorization.enabled" = true;
         "editor.formatOnPaste" = true;
