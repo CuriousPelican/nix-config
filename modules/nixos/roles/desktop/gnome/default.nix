@@ -35,13 +35,17 @@ in {
       gnome-calendar
       gnome-user-docs # help
       gnome-contacts
-      # already as home packages
+      gnome-music
+
+      # already as separate home packages
       gnome-characters
       baobab
       gnome-text-editor
       loupe
       gnome-disk-utility
     ];
+
+    services.xserver.excludePackages = [ pkgs.xterm ];
 
     services.udev.packages = with pkgs; [gnome-settings-daemon];
   };

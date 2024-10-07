@@ -22,7 +22,7 @@ in {
 
     home.packages = with pkgs; [
       gnome-characters
-      gnome-text-editor
+      # gnome-text-editor
       onlyoffice-bin
       switcheroo # ImageMagick dependency fixed
     ];
