@@ -75,7 +75,7 @@ in
         "git.confirmSync" = false;
 
         # Extensions
-        "markdown.extension.preview.autoShowPreviewToSide" = true;
+        "markdown.extension.preview.autoShowPreviewToSide" = false;
 
         # Editor
         "editor.bracketPairColorization.enabled" = true;
