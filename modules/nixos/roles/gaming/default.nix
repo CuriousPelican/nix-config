@@ -52,7 +52,7 @@ in {
     };
 
     environment.systemPackages = with pkgs; [
-		  steamtinkerlaunch
+		  steamtinkerlaunch # https://github.com/NixOS/nixpkgs/issues/210018
 		];
   };
 }
