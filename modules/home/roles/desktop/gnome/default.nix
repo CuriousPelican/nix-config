@@ -20,8 +20,9 @@ in {
   };
 
   config = mkIf cfg.enable {
-    services.custom.kdeconnect.enable = lib.mkForce false;
+    roles.desktop.addons.nautilus.enable = true;
 
+    services.custom.kdeconnect.enable = lib.mkForce false;
     xdg.mimeApps = {
       defaultApplications = associations;
       associations.added = associations;
@@ -30,7 +31,6 @@ in {
     home.packages = with pkgs; [
       gnome-tweaks
       dconf-editor
-
       gnomeExtensions.forge # tiling window manager
       gnomeExtensions.appindicator # systray icons
       # gnomeExtensions.just-perfection # many custom settings
@@ -39,24 +39,19 @@ in {
       gnomeExtensions.clipboard-indicator
       gnomeExtensions.hide-universal-access # hide accessibility icon from bar (due to font scaling)
       gnomeExtensions.grand-theft-focus # remove "window is ready"
-
       # installed with gnome-shell-extensions
       # gnomeExtensions.launch-new-instance
       # gnomeExtensions.user-themes
     ];
 
     dconf.settings = {
-      "com/github/stunkymonkey/nautilus-open-any-terminal" = {
-        terminal = config.system.xdg.terminal;
-      };
-
       "org/gnome/desktop/interface".enable-hot-corners = false;
 
       # focus window when clicking on a file, link, ...
       # not working, using grand-theft-focus
       # "org/gnome/desktop/wm/preferences".auto-raise= true;
 
-      # scaling
+      # fractional scaling
       "org/gnome/mutter".experimental-features = [ "scale-monitor-framebuffer" ];
 
       "org/gnome/shell" = {
@@ -77,10 +72,6 @@ in {
       "org/gnome/shell/extensions/appindicator" = {
         legacy-tray-enabled = true;
       };
-    };
-
-    xdg.configFile."gtk-3.0/bookmarks" = {
-      source = secretspath + "/nautilus-bookmarks"; # path object, not str
     };
   };
 }
