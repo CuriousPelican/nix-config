@@ -18,7 +18,7 @@ in {
       davinci-resolve # enable amd_opencl in nixos hardware.gpu.amd_opencl
       gimp
       tenacity
-      youtube-tui
+      yt-dlp
     ];
   };
 }
