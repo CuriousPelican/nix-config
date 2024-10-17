@@ -27,15 +27,15 @@ in {
 
     programs.gui = {
       anytype.enable = true;
-      bitwarden.enable = true;
       browsers = {
         firefox.enable = true;
         brave.enable = true;
       };
     };
 
-    # TODO: move to DE specific ?
-    # services.custom.kdeconnect.enable = true;
+    # home.packages = with pkgs; [
+    #   bitwarden-desktop
+    # ];
 
     system.xdg.enable = true;
   };
