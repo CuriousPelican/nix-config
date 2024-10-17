@@ -8,7 +8,6 @@
 with lib;
 with lib.custom; let
   cfg = config.roles.desktop.gnome;
-  secretspath = builtins.toString inputs.mysecrets;
 
   associations = {
     "x-scheme-handler/sms" = [ "org.gnome.Shell.Extensions.GSConnect.desktop" ];

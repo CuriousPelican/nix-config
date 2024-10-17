@@ -2,10 +2,13 @@
   config,
   lib,
   pkgs,
+  inputs,
   ...
 }:
 with lib;
 with lib.custom; let
+  secretspath = builtins.toString inputs.mysecrets;
+
   cfg = config.roles.desktop.addons.nautilus;
 in {
   options.roles.desktop.addons.nautilus = with types; {
