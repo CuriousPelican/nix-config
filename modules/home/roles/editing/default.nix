@@ -15,7 +15,8 @@ in {
   config = mkIf cfg.enable {
     home.packages = with pkgs; [
       darktable # may need to run a darktable-cltest command for opengl acceleration
-      davinci-resolve-studio # enable amd_opencl in nixos hardware.gpu.amd_opencl
+      # davinci-resolve-studio # enable amd_opencl in nixos hardware.gpu.amd_opencl
+      pkgs.custom.custom-davinci-resolve-studio
       gimp
       tenacity
       yt-dlp
