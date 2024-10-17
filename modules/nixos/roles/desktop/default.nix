@@ -36,6 +36,7 @@ in {
       tailscale.enable = true;
       tailscale.role = "client";
       wireshark.enable = true;
+      virtualisation.distrobox.enable = true;
     };
 
     system = {
