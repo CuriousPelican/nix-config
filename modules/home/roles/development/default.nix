@@ -27,6 +27,7 @@ in {
 
     home.packages = with pkgs; [
       devenv
+      arduino-ide
     ];
 
     nix.registry = {

@@ -17,6 +17,7 @@ in {
       darktable # may need to run a darktable-cltest command for opengl acceleration
       # davinci-resolve-studio # enable amd_opencl in nixos hardware.gpu.amd_opencl
       gimp
+      obs
       tenacity
       yt-dlp
     ];
