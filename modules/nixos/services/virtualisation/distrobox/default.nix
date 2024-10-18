@@ -13,7 +13,7 @@ in {
   };
 
   config = mkIf cfg.enable {
-    services.custom.virtualisation.distrobox.enable = true;
+    services.custom.virtualisation.podman.enable = true;
 
     environment.systemPackages = with pkgs; [
       distrobox
