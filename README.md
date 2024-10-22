@@ -47,6 +47,7 @@
 <details>
 <summary>Long-term</summary><br>
 
+- follow [platformio status](https://github.com/NixOS/nixpkgs/pull/237313)
 - nixai
 - disko
 - install & nixos-anywhere
