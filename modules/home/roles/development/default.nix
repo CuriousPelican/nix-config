@@ -28,7 +28,7 @@ in {
     home.packages = with pkgs; [
       devenv
       arduino-ide
-      platfomrio-core
+      platformio-core
     ];
 
     nix.registry = {
