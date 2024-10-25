@@ -14,12 +14,11 @@ in {
 
   config = mkIf cfg.enable {
     home.packages = with pkgs; [
+      audacity
       darktable # may need to run a darktable-cltest command for opengl acceleration
       # davinci-resolve-studio # enable amd_opencl in nixos hardware.gpu.amd_opencl
       gimp
-      lmms
       obs-studio
-      tenacity
       yt-dlp
     ];
 
