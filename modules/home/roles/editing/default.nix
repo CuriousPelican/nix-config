@@ -22,6 +22,6 @@ in {
       yt-dlp
     ];
 
-    programs.gui.patched-davinci.enable = true;
+    programs.gui.davinci.enable = false;
   };
 }
