@@ -68,7 +68,7 @@
 <details>
 <summary>Post Install</summary><br>
 
-- `tailscale login --login-server=https://...`
+- `tailscale up --login-server=https://... --accept-routes`
 - `tailscale up` & 100.100.100.100
 
 - syncthing connect to other devices & add shares
