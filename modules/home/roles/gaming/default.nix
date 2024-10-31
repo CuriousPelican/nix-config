@@ -25,6 +25,7 @@ in {
     roles.gaming.addons.mangohud.enable = true;
 
     home.packages = with pkgs; [
+      moonlight-qt
       winetricks
       protontricks
       wineWowPackages.waylandFull
