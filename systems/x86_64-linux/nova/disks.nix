@@ -22,7 +22,7 @@
               };
             };
             luks = {
-              end = "100%";
+              end = "-200G"; #100%
               label = "luks";
               content = {
                 type = "luks";
@@ -40,7 +40,7 @@
                     };
                     "/swap" = {
                       mountpoint = "/swap";
-                      swap.swapfile.size = "64G";
+                      swap.swapfile.size = "8G";
                     };
                   };
                 };
