@@ -18,7 +18,6 @@ in {
     home.packages = with pkgs; [
       #bottom
       corectrl
-      kdiskmark
       mission-center
       s-tui
     ];

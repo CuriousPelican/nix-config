@@ -31,6 +31,9 @@ in {
     ]
     ++ lib.optionals cfg.secureBoot [sbctl];
 
+    # issue with dual boot
+    time.hardwareClockInLocalTime = true;
+
     boot = {
       # if plymouth on
       kernelParams = lib.optionals cfg.plymouth ["quiet" "splash" "loglevel=3" "udev.log_level=0"];
