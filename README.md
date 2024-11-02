@@ -49,8 +49,6 @@
 
 - follow [platformio status](https://github.com/NixOS/nixpkgs/pull/237313)
 - nixai
-- disko
-- install & nixos-anywhere
 - swww stylix
 - hyprland
 - topology & snowflake docs
@@ -65,22 +63,24 @@
 
 - if not altready present, on target: `nixos-generate-config --dir "path/to/dir" --no-filesystems` & add that to repo
 
-### Option 1 - Install to remote with disk partitioning (need to have disko import in config)
+### Option 1 - Install to remote with disk partitioning (need to have disko import in config) - may work on host system
 
 **Need to be on an OS supporting flakes**
 
 - `echo "my-super-safe-password" >/tmp/secret.key`
-  Call nixos-anywhere with disk encryption keys (stored in the installer environment, after kexec but before installation): `nix run github:nix-community/nixos-anywhere -- --disk-encryption-keys /tmp/secret.key /tmp/secret.key --flake '.#machine-name' nixos@ip`
+  Call nixos-anywhere with disk encryption keys (stored in the installer environment, after kexec but before installation): `nix run github:nix-community/nixos-anywhere -- --disk-encryption-keys /tmp/secret.key /tmp/secret.key --flake .#<machine-name> root@<ip>` **check that /tmp/secret.key doesn't exist on target**
 - `nix shell nixpkgs#wipe --command bash -c "wipe /tmp/secret.key"`
 
 - on target: eventually **Manage keys**
+
+- to update config on remote: `nixos-rebuild switch --flake .#<machine-name> --target-host "root@<ip>"`
 
 ### Option 2 - Install from scratch on host (need to NOT have disko import in config)
 
 - boot on nix live CD & install NixOS with drives config & right user
 - configuration.nix: add `nix.settings.experimental-features = [ "nix-command" "flakes" ];` & reboot
 - **Manage keys**
-- `nixos-rebuild switch --flake .#machine-name`
+- `nixos-rebuild switch --flake .#<machine-name>`
 
 </details>
 
