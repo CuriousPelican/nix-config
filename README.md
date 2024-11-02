@@ -63,11 +63,11 @@
 <details>
 <summary>Install</summary><br>
 
+- if not altready present, on target: `nixos-generate-config --dir "path/to/dir" --no-filesystems` & add that to repo
+
 ### Option 1 - Install to remote with disk partitioning (need to have disko import in config)
 
 **Need to be on an OS supporting flakes**
-
-- if not altready present, on target: `nixos-generate-config --dir "path/to/dir" --no-filesystems` & add that to repo
 
 - `echo "my-super-safe-password" >/tmp/secret.key`
   Call nixos-anywhere with disk encryption keys (stored in the installer environment, after kexec but before installation): `nix run github:nix-community/nixos-anywhere -- --disk-encryption-keys /tmp/secret.key /tmp/secret.key --flake '.#machine-name' nixos@ip`
@@ -90,6 +90,7 @@
 - add id_25519 to repo / retreive id_25519
 - `git clone git@codeberg.org:CuriousPelican/nix-config.git ~/.nix-config` & same for secrets
 - see secrets: derivate host key, retreive/make user key, add them to .sops.yaml & rekey
+- pass manager: add user ssh & age keys
 
 </details>
 
@@ -100,9 +101,6 @@
 - `tailscale up` & 100.100.100.100
 
 - syncthing connect to other devices & add shares
-
-- pass manager: add user ssh & age keys
-- add to .sops.yaml the device host key (still [great tutorial](https://unmovedcentre.com/posts/secrets-management/#initializing-secrets-and-keys))
 
 </details>
 
