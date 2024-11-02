@@ -63,6 +63,34 @@
 <details>
 <summary>Install</summary><br>
 
+### Option 1 - Install to remote with disk partitioning (need to have disko import in config)
+
+**Need to be on an OS supporting flakes**
+
+- if not altready present, on target: `nixos-generate-config --dir "path/to/dir" --no-filesystems` & add that to repo
+
+- `echo "my-super-safe-password" >/tmp/secret.key`
+  Call nixos-anywhere with disk encryption keys (stored in the installer environment, after kexec but before installation): `nix run github:nix-community/nixos-anywhere -- --disk-encryption-keys /tmp/secret.key /tmp/secret.key --flake '.#machine-name' nixos@ip`
+- `nix shell nixpkgs#wipe --command bash -c "wipe /tmp/secret.key"`
+
+- on target: eventually **Manage keys**
+
+### Option 2 - Install from scratch on host (need to NOT have disko import in config)
+
+- boot on nix live CD & install NixOS with drives config & right user
+- configuration.nix: add `nix.settings.experimental-features = [ "nix-command" "flakes" ];` & reboot
+- **Manage keys**
+- `nixos-rebuild switch --flake .#machine-name`
+
+</details>
+
+<details>
+<summary>Manage keys</summary><br>
+
+- add id_25519 to repo / retreive id_25519
+- `git clone git@codeberg.org:CuriousPelican/nix-config.git ~/.nix-config` & same for secrets
+- see secrets: derivate host key, retreive/make user key, add them to .sops.yaml & rekey
+
 </details>
 
 <details>
@@ -85,6 +113,7 @@
 - Included example devShells templates: `dev` (linked to [MordragT](https://github.com/MordragT/nix-templates) templates) and `devext` (linked to [the-nix-way](https://github.com/the-nix-way/dev-templates))
 - List all templates from `dev`: `nix flake show dev`
 - Use a template from `dev`: In dir, `nix flake init -t dev#<name>`
+- **OR** use [devenv.sh](https://devenv.sh/), it's really nice
 - Allow direnv for this dir: In dir, `direnv allow`
 - Simply activate once the environment: `nix develop`
 

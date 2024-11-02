@@ -5,6 +5,7 @@
 }: {
   imports = [
     ./hardware-configuration.nix
+    ./manual-disks.nix # muttually exclusive with disks.nix
     # ./disks.nix
   ];
 
