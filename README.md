@@ -38,14 +38,15 @@
 ## ✅ TODO
 
 <details>
-<summary>Short-term</summary><br>
+<summary>Short-term</summary>
 
 - Build fails with Rust 1.8.0 (E0282), wait for fix (git delta, easyeffects)
 
-</details>
+<br></details>
 
 <details>
-<summary>Long-term</summary><br>
+
+<summary>Long-term</summary>
 
 - follow [platformio status](https://github.com/NixOS/nixpkgs/pull/237313)
 - nixai
@@ -59,9 +60,9 @@
 ## 💿 Usage & Installation
 
 <details>
-<summary>Install</summary><br>
+<summary>Install</summary>
 
-- if not altready present, on target: `nixos-generate-config --dir "path/to/dir" --no-filesystems` & add that to repo
+- if not already present, on target: `nixos-generate-config --dir "path/to/dir" --no-filesystems` & add that to repo
 
 ### Option 1 - Install to remote with disk partitioning (need to have disko import in config) - may work on host system
 
@@ -71,9 +72,11 @@
   Call nixos-anywhere with disk encryption keys (stored in the installer environment, after kexec but before installation): `nix run github:nix-community/nixos-anywhere -- --disk-encryption-keys /tmp/secret.key /tmp/secret.key --flake .#<machine-name> root@<ip>` **check that /tmp/secret.key doesn't exist on target**
 - `nix shell nixpkgs#wipe --command bash -c "wipe /tmp/secret.key"`
 
-- on target: eventually **Manage keys**
+on target: eventually **Manage keys**
 
-- to update config on remote: `nixos-rebuild switch --flake .#<machine-name> --target-host "root@<ip>"`
+to update config on remote: `nixos-rebuild switch --flake .#<machine-name> --target-host "root@<ip>"`
+
+<br>
 
 ### Option 2 - Install from scratch on host (need to NOT have disko import in config)
 
@@ -82,30 +85,35 @@
 - **Manage keys**
 - `nixos-rebuild switch --flake .#<machine-name>`
 
-</details>
+Note about Windows: If installed after, might destroy GPT table. To fix boot ubuntu live & use `gdisk` to recover from backup
+
+<br></details>
 
 <details>
-<summary>Manage keys</summary><br>
+
+<summary>Manage keys</summary>
 
 - add id_25519 to repo / retreive id_25519
 - `git clone git@codeberg.org:CuriousPelican/nix-config.git ~/.nix-config` & same for secrets
 - see secrets: derivate host key, retreive/make user key, add them to .sops.yaml & rekey
 - pass manager: add user ssh & age keys
 
-</details>
+<br></details>
 
 <details>
-<summary>Post Install</summary><br>
+
+<summary>Post Install</summary>
 
 - `tailscale up --login-server=https://... --accept-routes`
 - `tailscale up` & 100.100.100.100
 
 - syncthing connect to other devices & add shares
 
-</details>
+<br></details>
 
 <details>
-<summary>Development environments</summary><br>
+
+<summary>Development environments</summary>
 
 - List all registry entries: `nix registry list`
 - Included example devShells templates: `dev` (linked to [MordragT](https://github.com/MordragT/nix-templates) templates) and `devext` (linked to [the-nix-way](https://github.com/the-nix-way/dev-templates))
