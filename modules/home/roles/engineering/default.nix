@@ -15,7 +15,7 @@ in {
   config = mkIf cfg.enable {
 
     home.packages = with pkgs; [
-      quartus-prime-lite
+      #quartus-prime-lite
       #ciscoPacketTracer8 # annoying as F, better in a nix shell need to:
           # dl, rename
           # prefetch with nix-prefetch-url --type sha256 file:///path/to/CiscoPacketTracer822_amd64_signed.deb
