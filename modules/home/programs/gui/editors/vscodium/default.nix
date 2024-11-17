@@ -66,9 +66,9 @@ in
 
         # Formatters
         "editor.defaultFormatter" = "esbenp.prettier-vscode";
-        "[shellscript]" = {
-          "editor.defaultFormatter" = "foxundermoon.shell-format";
-        };
+        "[shellscript]"."editor.defaultFormatter" = "foxundermoon.shell-format";
+        "[gitignore]"."editor.defaultFormatter" = "foxundermoon.shell-format";
+        #"[gitignore]"."editor.formatOnSave" = false;
 
         # Git settings
         "git.autofetch" = true;

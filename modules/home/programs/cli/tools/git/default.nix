@@ -32,6 +32,7 @@ in {
       };
 
       extraConfig = {
+        pull.rebase = false;
         core = {
           editor = "vim";
           # pager = "delta"; # already set by git.delta
