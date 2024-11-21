@@ -24,9 +24,7 @@
     };
   };
 
-  services.custom = {
-    virtualisation.virtualbox.enable = true;
-  };
+  environment.systemPackages = [ pkgs.SDL2_mixer ];
 
   networking.hostName = "nova";
 
