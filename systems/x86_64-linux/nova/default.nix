@@ -24,8 +24,6 @@
     };
   };
 
-  environment.systemPackages = [ pkgs.SDL2_mixer ];
-
   networking.hostName = "nova";
 
   boot = {

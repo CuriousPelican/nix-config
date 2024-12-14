@@ -29,6 +29,7 @@ in {
       devenv
       arduino-ide
       platformio-core
+      python313
     ];
 
     nix.registry = {
