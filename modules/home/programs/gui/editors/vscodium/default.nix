@@ -2,11 +2,13 @@
   config,
   lib,
   pkgs,
+  inputs,
   ...
 }:
 with lib;
 with lib.custom; let
   cfg = config.programs.gui.editors.vscodium;
+  secretspath = builtins.toString inputs.mysecrets;
 in
 {
   options.programs.gui.editors.vscodium = {
@@ -43,6 +45,7 @@ in
         shardulm94.trailing-spaces
         vscode-icons-team.vscode-icons
         yzhang.markdown-all-in-one
+        continue.continue
       ];
 
       keybindings = [
@@ -92,6 +95,10 @@ in
         "terminal.integrated.cursorBlinking" = true;
         "terminal.integrated.defaultProfile.linux" = config.system.xdg.shell;
       };
+    };
+
+    home.file.".continue/config.json" = {
+      source = secretspath + "/continue-config.json"; # path object, not str
     };
   };
 }
