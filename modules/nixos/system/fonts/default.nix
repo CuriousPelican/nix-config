@@ -26,12 +26,10 @@ in {
         # Emojis
         noto-fonts-color-emoji
 	      # Nerd Fonts
-	      (nerdfonts.override { fonts = [
-	        "JetBrainsMono"
-	        #"FiraCode"
-	        #"Monaspace"
-	        "NerdFontsSymbolsOnly"
-	      ];})
+        nerd-fonts.symbols-only
+        nerd-fonts.jetbrains-mono
+        #nerd-fonts.fira-code
+        #nerd-fonts.monaspace
 	      # Microsoft corefonts (libreoffice, ...)
 	      corefonts
         vistafonts
