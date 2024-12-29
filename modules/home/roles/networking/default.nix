@@ -15,9 +15,10 @@ in {
   config = mkIf cfg.enable {
     home.packages = with pkgs; [
       traceroute
-      trayscale
+      #trayscale
       wireshark
       nmap
+      sshuttle
     ];
   };
 }
