@@ -30,6 +30,7 @@ in {
       arduino-ide
       platformio-core
       python313
+      cairo
     ];
 
     nix.registry = {
