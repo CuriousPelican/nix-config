@@ -20,5 +20,9 @@ in {
       nmap
       sshuttle
     ];
+
+    home.shellAliases = {
+      proxy = mkForce "${getExe pkgs.sshuttle} -r proxy.viarezo.fr 138.195.128.0/19";
+    };
   };
 }
