@@ -114,7 +114,7 @@ user_pref("security.insecure_connection_text.pbmode.enabled", true);
 user_pref("network.IDN_show_punycode", true);
 
 /** HTTPS-FIRST MODE ***/
-user_pref("dom.security.https_first", true);
+user_pref("dom.security.https_first", false); // anoying for local ip
 
 /** PROXY / SOCKS / IPv6 ***/
 user_pref("network.proxy.socks_remote_dns", true);
