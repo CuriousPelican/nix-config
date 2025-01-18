@@ -43,8 +43,16 @@ in {
       # gnomeExtensions.user-themes
     ];
 
+    # TUTORIALS
+    # What's dconf & ho to use gsettings: https://askubuntu.com/questions/22313/what-is-dconf-what-is-its-function-and-how-do-i-use-it
+    # dconf cheatsheet: https://commandmasters.com/commands/dconf-linux/
+    # see what key is modified by gnome tweaks (4eg): https://unix.stackexchange.com/questions/360998/what-files-does-the-gnome-tweak-tool-act-on-when-changing-the-typing-settings
     dconf.settings = {
+      # disable hot corners
       "org/gnome/desktop/interface".enable-hot-corners = false;
+
+      # caps lock numbers & altgr config
+      "/org/gnome/desktop/input-sources".xkb-options = [ "lv3:ralt_switch" "caps:digits_row" ];
 
       # focus window when clicking on a file, link, ...
       # not working, using grand-theft-focus
