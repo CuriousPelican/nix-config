@@ -11,6 +11,7 @@ with lib.custom; let
 in {
   options.system.locale = {
     enable = mkEnableOption "Whether or not to manage locale settings.";
+    localTime = mkBoolOpt true "Whether or not to implement windows dual boot time fix.";
   };
 
   config = mkIf cfg.enable {
@@ -30,6 +31,8 @@ in {
       };
     };
     time.timeZone = "Europe/Paris";
+    # solve windows dual boot issues with time
+    time.hardwareClockInLocalTime = cfg.localTime;
 
     # Configure keymap in X11
     # options list: https://gist.github.com/jatcwang/ae3b7019f219b8cdc6798329108c9aee
