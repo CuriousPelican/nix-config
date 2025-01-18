@@ -41,6 +41,7 @@
 <summary>Short-term</summary>
 
 - Build fails with Rust 1.8.0 (E0282), wait for fix (git delta, easyeffects)
+- Issue parsing base16 with stylix, wait for fix (stylix.targets.vim.enable)
 
 <br></details>
 

@@ -17,6 +17,7 @@ in {
       enable = true;
       defaultEditor = true;
     };
+    stylix.targets.vim.enable = false;
 
     # home.packages = with pkgs; [
     #   vim
