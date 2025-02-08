@@ -11,6 +11,7 @@ with lib.custom; let
 in {
   options.hardware.electronics = with types; {
     enable = mkEnableOption "Enable electronic cards support (mostly permissions, dialout already in user).";
+    adb = mkEnableOption "Enable adb support";
   };
 
   config = mkIf cfg.enable {
@@ -22,5 +23,8 @@ in {
       SUBSYSTEMS=="usb", ATTRS{idVendor}=="09fb", ATTRS{idProduct}=="6010", MODE="0666"
       SUBSYSTEMS=="usb", ATTRS{idVendor}=="09fb", ATTRS{idProduct}=="6810", MODE="0666"
     '';
+
+    programs.adb.enable = cfg.adb;
+    users.users.${config.user.name}.extraGroups = mkIf cfg.adb [ "adbusers" ];
   };
 }

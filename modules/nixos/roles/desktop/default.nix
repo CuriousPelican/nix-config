@@ -21,11 +21,10 @@ in {
     hardware = {
       audio.enable = true;
       audio.noisetorch = true;
-
       bluetoothctl.enable = true;
       # bluetoothctl.blueman = true; # nothing to do there
-
       electronics.enable = true;
+      electronics.adb = true;
       printing.enable = true;
     };
 

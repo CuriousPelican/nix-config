@@ -14,8 +14,6 @@ in {
 
   config = mkIf cfg.enable {
     programs = {
-      adb.enable = true;
-
       cli.tools = {
         direnv.enable = true;
         lazygit.enable = true;
@@ -34,8 +32,6 @@ in {
       python313
       cairo
     ];
-
-    users.users.${config.user.name}.extraGroups = [ "adbusers" ];
 
     nix.registry = {
       dev.to = {
