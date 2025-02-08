@@ -579,10 +579,10 @@
     "mysecrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1737163278,
-        "narHash": "sha256-I7CN8a/Xqp7htbVzvJnIs/hcybjIrNPHG7wAOLwuX+s=",
+        "lastModified": 1737203818,
+        "narHash": "sha256-3ZDcJQixouZwhEO3gRrQQkSbdosUW8v8NnmFencS7rU=",
         "ref": "refs/heads/main",
-        "rev": "ffd138419b65d5ca8f8419bbede30fcd8c99709f",
+        "rev": "8b924081aac784becd82babf1cc49931f8154fce",
         "shallow": true,
         "type": "git",
         "url": "ssh://git@codeberg.org/CuriousPelican/nix-secrets.git"
