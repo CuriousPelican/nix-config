@@ -11,7 +11,7 @@ with lib.custom; let
 in {
   options.hardware.gpu = with types; {
     enable = mkEnableOption "Enable & manage GPU support.";
-    amd_gpu = mkEnableOption "Enable or disable amd_opencl.";
+    amd_gpu = mkEnableOption "Enable or disable amd_gpu.";
   };
 
   config = mkIf cfg.enable {

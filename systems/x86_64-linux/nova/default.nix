@@ -12,7 +12,7 @@
   hardware.battery.enable = true;
   hardware.gpu = {
     enable = true;
-    amd_opencl = true; # needed for davinci
+    amd_gpu = true; # needed for davinci
   };
 
   roles = {
