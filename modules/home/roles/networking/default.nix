@@ -15,6 +15,7 @@ in {
   config = mkIf cfg.enable {
     home.packages = with pkgs; [
       dig
+      eddie
       traceroute
       #trayscale
       wireshark
