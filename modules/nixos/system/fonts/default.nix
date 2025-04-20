@@ -22,9 +22,9 @@ in {
         # Google No Tofu
         noto-fonts
         # JP, CH, KR
-        noto-fonts-cjk-sans
+        #noto-fonts-cjk-sans
         # Emojis
-        noto-fonts-color-emoji
+        #noto-fonts-color-emoji
 	      # Nerd Fonts
         nerd-fonts.symbols-only
         nerd-fonts.jetbrains-mono

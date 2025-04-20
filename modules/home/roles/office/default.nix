@@ -24,7 +24,7 @@ in {
       gnome-characters
       # gnome-text-editor
       onlyoffice-bin
-      switcheroo # ImageMagick dependency fixed
+      #switcheroo # ImageMagick dependency fixed
     ];
   };
 }
