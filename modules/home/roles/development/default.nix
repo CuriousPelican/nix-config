@@ -30,7 +30,8 @@ in {
       arduino-ide
       platformio-core
       python313
-      cairo
+      p7zip
+      unrar
     ];
 
     nix.registry = {
