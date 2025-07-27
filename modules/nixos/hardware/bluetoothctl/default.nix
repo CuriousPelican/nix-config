@@ -20,6 +20,7 @@ in {
     hardware = {
       bluetooth = {
         enable = true;
+        powerOnBoot = false;
         # all options: https://github.com/bluez/bluez/blob/master/src/main.conf
         settings = {
           General = {

@@ -22,7 +22,7 @@ in {
         auto-optimise-store = lib.mkDefault true;
         use-xdg-base-directories = true; # unclear: https://github.com/NixOS/nix/issues/1079
         experimental-features = lib.mkForce ["nix-command" "flakes"];
-#        system-features = ["kvm" "big-parallel" "nixos-test" "benchmark"]; # default
+        warn-dirty = false;
       };
 
       gc = {

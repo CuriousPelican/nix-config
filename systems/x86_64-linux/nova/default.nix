@@ -20,16 +20,16 @@
 
     desktop = {
       enable = true;
-      gnome.enable = true;
+      addons.gnome.enable = true;
     };
   };
 
   networking.hostName = "nova";
 
-  boot = {
-    # supportedFilesystems = lib.mkForce ["btrfs"];
-    kernelPackages = pkgs.linuxPackages_latest;
-  };
+  # boot = {
+  #   # supportedFilesystems = lib.mkForce ["btrfs"];
+  #   kernelPackages = pkgs.linuxPackages_latest;
+  # };
 
   system.stateVersion = "23.11";
 }

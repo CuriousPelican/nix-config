@@ -34,17 +34,17 @@ in {
       unrar
     ];
 
-    nix.registry = {
-      dev.to = {
-        type = "github";
-        owner = "MordragT";
-        repo = "nix-templates";
-      };
-      devext.to = {
-        type = "github";
-        owner = "the-nix-way";
-        repo = "dev-templates";
-      };
-    };
+    # nix.registry = {
+    #   dev.to = {
+    #     type = "github";
+    #     owner = "MordragT";
+    #     repo = "nix-templates";
+    #   };
+    #   devext.to = {
+    #     type = "github";
+    #     owner = "the-nix-way";
+    #     repo = "dev-templates";
+    #   };
+    # };
   };
 }

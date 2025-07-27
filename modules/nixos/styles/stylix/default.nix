@@ -17,7 +17,6 @@ in {
   options.styles.stylix = with types; {
     enable = mkEnableOption "Enable stylix.";
     base16Theme = mkOpt str "catppuccin-mocha.yaml" "Base16 theme to apply."; # https://github.com/tinted-theming/schemes/tree/spec-0.11/base16
-    wallpaper = mkOpt str "kurzgesagt-baby-star.jpg" "Name of the image to choose for the wallpaper.";
   };
 
   imports = with inputs; [
@@ -25,44 +24,19 @@ in {
   ];
 
   config = lib.mkIf cfg.enable {
+    fonts = {
+      enableDefaultPackages = true;
+      fontDir.enable = true;
+      fontconfig = {
+        enable = true;
+        useEmbeddedBitmaps = true;
+      };
+    };
+
     stylix = {
       enable = true;
       autoEnable = true;
       base16Scheme = "${pkgs.base16-schemes}/share/themes/${cfg.base16Theme}";
-
-      image = lib.snowfall.fs.get-file "packages/wallpapers/wallpapers/${cfg.wallpaper}"; # wallpaper, aparently needed
-
-      polarity = "either";
-
-      cursor = {
-        name = "Bibata-Modern-Classic";
-        package = pkgs.bibata-cursors;
-        size = 24;
-      };
-
-      fonts = {
-        sizes = {
-          terminal = 12;
-          applications = 12;
-          popups = 12;
-        };
-        serif = {
-          package = pkgs.noto-fonts;
-          name = "Noto Serif";
-        };
-        sansSerif = {
-          package = pkgs.noto-fonts;
-          name = "Noto Sans";
-        };
-        monospace = {
-          package = pkgs.nerd-fonts.jetbrains-mono;
-          name = "JetBrainsMono Nerd Font Mono"; # "JetBrainsMono Nerd Font Mono" ?
-        };
-        emoji = {
-          package = pkgs.noto-fonts-emoji;
-          name = "Noto Color Emoji";
-        };
-      };
 
       # stylix needs to be a NixOS + home-manager module because options differ (eg: boot-related only in NixOS module)
       # this option disables link with home manager config, a link only possible if home-manager isn't installed as standalone

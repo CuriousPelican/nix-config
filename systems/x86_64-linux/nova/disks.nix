@@ -22,7 +22,7 @@
               };
             };
             luks = {
-              end = "-175G"; #100%
+              end = "-400G"; #100%
               label = "luks";
               content = {
                 type = "luks";

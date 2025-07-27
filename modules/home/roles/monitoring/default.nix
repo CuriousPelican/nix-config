@@ -16,7 +16,7 @@ in {
     programs.cli.tools.bottom.enable = true;
 
     home.packages = with pkgs; [
-      #bottom
+      bottom
       corectrl
       mission-center
       s-tui

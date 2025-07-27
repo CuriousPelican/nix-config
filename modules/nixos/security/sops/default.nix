@@ -37,7 +37,6 @@ in {
 
       secrets = {
         baseDomain = { };
-
         "hashedPass/curious" = { };
       };
     };

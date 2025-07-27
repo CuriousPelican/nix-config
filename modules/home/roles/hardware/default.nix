@@ -16,7 +16,6 @@ in {
     home.packages = with pkgs; [
       baobab
       gnome-disk-utility
-      gnome-firmware
       gparted
       ncdu
       rpi-imager

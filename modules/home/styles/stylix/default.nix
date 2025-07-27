@@ -17,7 +17,7 @@ in {
   options.styles.stylix = with types; {
     enable = mkEnableOption "Enable stylix.";
     base16Theme = mkOpt str "catppuccin-mocha.yaml" "Base16 theme to apply."; # https://github.com/tinted-theming/schemes/tree/spec-0.11/base16
-    wallpaper = mkOpt str "kurzgesagt-baby-star.jpg" "Name of the image to choose for the wallpaper.";
+    wallpaper = mkOpt str "3kitty.jpg" "Name of the image to choose for the wallpaper.";
   };
 
   imports = with inputs; [
@@ -25,6 +25,13 @@ in {
   ];
 
   config = lib.mkIf cfg.enable {
+    
+    fonts.fontconfig.enable = true;
+    home.packages = with pkgs; [
+      nerd-fonts.symbols-only
+      open-sans
+    ];
+
     stylix = {
       enable = true;
       autoEnable = true;
@@ -33,6 +40,15 @@ in {
       image = lib.snowfall.fs.get-file "packages/wallpapers/wallpapers/${cfg.wallpaper}"; # wallpaper, aparently needed
 
       polarity = "either";
+
+      iconTheme = {
+        enable = true;
+        package = pkgs.catppuccin-papirus-folders.override {
+          flavor = "mocha";
+          accent = "lavender";
+        };
+        dark = "Papirus-Dark";
+      };
 
       cursor = {
         name = "Bibata-Modern-Classic";

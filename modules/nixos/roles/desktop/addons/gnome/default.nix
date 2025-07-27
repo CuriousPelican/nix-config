@@ -7,14 +7,21 @@
 }:
 with lib;
 with lib.custom; let
-  cfg = config.roles.desktop.gnome;
+  cfg = config.roles.desktop.addons.gnome;
 in {
-  options.roles.desktop.gnome = with types; {
+  options.roles.desktop.addons.gnome = with types; {
     enable = mkEnableOption "Enable or disable the gnome DE.";
   };
 
   config = mkIf cfg.enable {
     roles.desktop.addons.nautilus.enable = true;
+
+    environment.sessionVariables = {
+      # Hint Electron apps to use wayland
+      NIXOS_OZONE_WL = "1";
+      # for firefox to run on wayland
+      "MOZ_ENABLE_WAYLAND" = "1";
+    };
 
     services = {
       xserver = {

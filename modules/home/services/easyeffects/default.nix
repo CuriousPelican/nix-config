@@ -14,6 +14,6 @@ in {
 
   config = mkIf cfg.enable {
     # TODO: wait for E0282 fix (build failure with rust 1.80)
-    services.easyeffects.enable = false;
+    services.easyeffects.enable = true;
   };
 }
